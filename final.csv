@@ -1,0 +1,1501 @@
+"Order ID",order_date_new,order_year,order_month,order_month_name,CustomerName,State,City,Category,Sub-Category,Amount,Profit,Quantity
+B-25601,2018-04-01,2018,4,April,Bharat,Gujarat,Ahmedabad,Furniture,Bookcases,1275,-1148,7
+B-25601,2018-04-01,2018,4,April,Bharat,Gujarat,Ahmedabad,Clothing,Stole,66,-12,5
+B-25601,2018-04-01,2018,4,April,Bharat,Gujarat,Ahmedabad,Clothing,Hankerchief,8,-2,3
+B-25601,2018-04-01,2018,4,April,Bharat,Gujarat,Ahmedabad,Electronics,"Electronic Games",80,-56,4
+B-25602,2018-04-01,2018,4,April,Pearl,Maharashtra,Pune,Electronics,Phones,168,-111,2
+B-25602,2018-04-01,2018,4,April,Pearl,Maharashtra,Pune,Electronics,Phones,424,-272,5
+B-25602,2018-04-01,2018,4,April,Pearl,Maharashtra,Pune,Electronics,Phones,2617,1151,4
+B-25602,2018-04-01,2018,4,April,Pearl,Maharashtra,Pune,Clothing,Saree,561,212,3
+B-25602,2018-04-01,2018,4,April,Pearl,Maharashtra,Pune,Clothing,Saree,119,-5,8
+B-25603,2018-04-03,2018,4,April,Jahan,"Madhya Pradesh",Bhopal,Clothing,Trousers,1355,-60,5
+B-25603,2018-04-03,2018,4,April,Jahan,"Madhya Pradesh",Bhopal,Furniture,Chairs,24,-30,1
+B-25603,2018-04-03,2018,4,April,Jahan,"Madhya Pradesh",Bhopal,Clothing,Saree,193,-166,3
+B-25603,2018-04-03,2018,4,April,Jahan,"Madhya Pradesh",Bhopal,Clothing,Trousers,180,5,3
+B-25603,2018-04-03,2018,4,April,Jahan,"Madhya Pradesh",Bhopal,Clothing,Stole,116,16,4
+B-25603,2018-04-03,2018,4,April,Jahan,"Madhya Pradesh",Bhopal,Clothing,Stole,107,36,6
+B-25603,2018-04-03,2018,4,April,Jahan,"Madhya Pradesh",Bhopal,Clothing,Hankerchief,12,1,2
+B-25603,2018-04-03,2018,4,April,Jahan,"Madhya Pradesh",Bhopal,Clothing,Kurti,38,18,1
+B-25604,2018-04-03,2018,4,April,Divsha,Rajasthan,Jaipur,Clothing,T-shirt,65,17,2
+B-25604,2018-04-03,2018,4,April,Divsha,Rajasthan,Jaipur,Clothing,Saree,157,5,9
+B-25605,2018-04-05,2018,4,April,Kasheen,"West Bengal",Kolkata,Clothing,Saree,75,0,7
+B-25606,2018-04-06,2018,4,April,Hazel,Karnataka,Bangalore,Clothing,Shirt,87,4,2
+B-25607,2018-04-06,2018,4,April,Sonakshi,"Jammu and Kashmir",Kashmir,Clothing,Leggings,50,15,4
+B-25608,2018-04-08,2018,4,April,Aarushi,"Tamil Nadu",Chennai,Furniture,Tables,1364,-1864,5
+B-25608,2018-04-08,2018,4,April,Aarushi,"Tamil Nadu",Chennai,Furniture,Chairs,476,0,3
+B-25608,2018-04-08,2018,4,April,Aarushi,"Tamil Nadu",Chennai,Clothing,Hankerchief,257,23,5
+B-25608,2018-04-08,2018,4,April,Aarushi,"Tamil Nadu",Chennai,Electronics,Printers,856,385,6
+B-25609,2018-04-09,2018,4,April,Jitesh,"Uttar Pradesh",Lucknow,Electronics,"Electronic Games",485,29,4
+B-25609,2018-04-09,2018,4,April,Jitesh,"Uttar Pradesh",Lucknow,Clothing,Saree,25,-5,4
+B-25610,2018-04-09,2018,4,April,Yogesh,Bihar,Patna,Electronics,Printers,1076,-38,4
+B-25610,2018-04-09,2018,4,April,Yogesh,Bihar,Patna,Clothing,Stole,107,-54,4
+B-25610,2018-04-09,2018,4,April,Yogesh,Bihar,Patna,Electronics,Accessories,68,-55,5
+B-25610,2018-04-09,2018,4,April,Yogesh,Bihar,Patna,Electronics,Printers,781,-594,6
+B-25610,2018-04-09,2018,4,April,Yogesh,Bihar,Patna,Clothing,Saree,43,0,3
+B-25610,2018-04-09,2018,4,April,Yogesh,Bihar,Patna,Furniture,Furnishings,30,-5,2
+B-25611,2018-04-11,2018,4,April,Anita,Kerala,Thiruvananthapuram,Clothing,Saree,160,-59,2
+B-25612,2018-04-12,2018,4,April,Shrichand,Punjab,Chandigarh,Furniture,Chairs,259,-55,2
+B-25613,2018-04-12,2018,4,April,Mukesh,Haryana,Chandigarh,Clothing,Saree,1603,0,9
+B-25614,2018-04-13,2018,4,April,Vandana,"Himachal Pradesh",Simla,Furniture,Bookcases,494,54,4
+B-25614,2018-04-13,2018,4,April,Vandana,"Himachal Pradesh",Simla,Electronics,"Electronic Games",98,-12,2
+B-25615,2018-04-15,2018,4,April,Bhavna,Sikkim,Gangtok,Clothing,Hankerchief,68,20,5
+B-25616,2018-04-15,2018,4,April,Kanak,Goa,Goa,Clothing,Hankerchief,42,12,5
+B-25616,2018-04-15,2018,4,April,Kanak,Goa,Goa,Clothing,Stole,116,-56,5
+B-25616,2018-04-15,2018,4,April,Kanak,Goa,Goa,Clothing,Hankerchief,22,-2,3
+B-25616,2018-04-15,2018,4,April,Kanak,Goa,Goa,Clothing,Hankerchief,14,-2,3
+B-25617,2018-04-17,2018,4,April,Sagar,Nagaland,Kohima,Electronics,"Electronic Games",305,-270,5
+B-25618,2018-04-18,2018,4,April,Manju,"Andhra Pradesh",Hyderabad,Furniture,Bookcases,362,127,1
+B-25618,2018-04-18,2018,4,April,Manju,"Andhra Pradesh",Hyderabad,Clothing,Hankerchief,12,0,2
+B-25619,2018-04-18,2018,4,April,Ramesh,Gujarat,Ahmedabad,Clothing,Saree,353,90,8
+B-25620,2018-04-20,2018,4,April,Sarita,Maharashtra,Pune,Electronics,Printers,193,46,1
+B-25621,2018-04-20,2018,4,April,Deepak,"Madhya Pradesh",Bhopal,Electronics,"Electronic Games",233,-10,5
+B-25621,2018-04-20,2018,4,April,Deepak,"Madhya Pradesh",Bhopal,Electronics,"Electronic Games",228,63,3
+B-25621,2018-04-20,2018,4,April,Deepak,"Madhya Pradesh",Bhopal,Electronics,Phones,333,-15,3
+B-25622,2018-04-22,2018,4,April,Monisha,Rajasthan,Jaipur,Clothing,Saree,534,0,3
+B-25623,2018-04-22,2018,4,April,Atharv,"West Bengal",Kolkata,Clothing,Stole,53,1,4
+B-25623,2018-04-22,2018,4,April,Atharv,"West Bengal",Kolkata,Clothing,Stole,158,69,3
+B-25623,2018-04-22,2018,4,April,Atharv,"West Bengal",Kolkata,Clothing,Saree,149,-87,4
+B-25623,2018-04-22,2018,4,April,Atharv,"West Bengal",Kolkata,Clothing,Stole,105,20,2
+B-25624,2018-04-22,2018,4,April,Vini,Karnataka,Bangalore,Clothing,Hankerchief,26,12,3
+B-25625,2018-04-23,2018,4,April,Pinky,"Jammu and Kashmir",Kashmir,Clothing,Hankerchief,97,29,2
+B-25625,2018-04-23,2018,4,April,Pinky,"Jammu and Kashmir",Kashmir,Clothing,Leggings,59,30,3
+B-25625,2018-04-23,2018,4,April,Pinky,"Jammu and Kashmir",Kashmir,Clothing,Saree,635,-349,5
+B-25626,2018-04-23,2018,4,April,Bhishm,Maharashtra,Mumbai,Electronics,Phones,46,-14,1
+B-25626,2018-04-23,2018,4,April,Bhishm,Maharashtra,Mumbai,Furniture,Chairs,1103,-276,3
+B-25627,2018-04-23,2018,4,April,Hitika,"Madhya Pradesh",Indore,Clothing,Stole,55,-39,4
+B-25628,2018-04-24,2018,4,April,Pooja,Bihar,Patna,Clothing,Skirt,45,13,4
+B-25628,2018-04-24,2018,4,April,Pooja,Bihar,Patna,Clothing,Saree,24,-9,4
+B-25628,2018-04-24,2018,4,April,Pooja,Bihar,Patna,Furniture,Furnishings,35,-8,2
+B-25629,2018-04-24,2018,4,April,Hemant,Kerala,Thiruvananthapuram,Clothing,Trousers,1560,421,3
+B-25630,2018-04-24,2018,4,April,Sahil,Punjab,Chandigarh,Clothing,Stole,133,12,5
+B-25630,2018-04-24,2018,4,April,Sahil,Punjab,Chandigarh,Clothing,Kurti,114,-39,5
+B-25630,2018-04-24,2018,4,April,Sahil,Punjab,Chandigarh,Electronics,Phones,143,-129,2
+B-25630,2018-04-24,2018,4,April,Sahil,Punjab,Chandigarh,Clothing,Stole,40,-7,3
+B-25630,2018-04-24,2018,4,April,Sahil,Punjab,Chandigarh,Clothing,T-shirt,34,-22,4
+B-25630,2018-04-24,2018,4,April,Sahil,Punjab,Chandigarh,Clothing,Kurti,42,-26,2
+B-25631,2018-04-24,2018,4,April,Ritu,Haryana,Chandigarh,Furniture,Furnishings,89,-89,2
+B-25632,2018-04-25,2018,4,April,Manish,"Himachal Pradesh",Simla,Clothing,Leggings,19,-2,2
+B-25633,2018-04-26,2018,4,April,Amit,Sikkim,Gangtok,Electronics,Phones,249,-130,4
+B-25633,2018-04-26,2018,4,April,Amit,Sikkim,Gangtok,Clothing,Saree,711,-8,4
+B-25633,2018-04-26,2018,4,April,Amit,Sikkim,Gangtok,Clothing,Trousers,496,-79,2
+B-25634,2018-04-26,2018,4,April,Sanjay,Goa,Goa,Furniture,Chairs,389,-83,3
+B-25635,2018-04-26,2018,4,April,Nidhi,Nagaland,Kohima,Clothing,Hankerchief,40,16,3
+B-25635,2018-04-26,2018,4,April,Nidhi,Nagaland,Kohima,Clothing,Skirt,23,2,2
+B-25635,2018-04-26,2018,4,April,Nidhi,Nagaland,Kohima,Clothing,Saree,382,30,3
+B-25636,2018-04-26,2018,4,April,Nishi,Maharashtra,Mumbai,Clothing,Saree,637,113,5
+B-25637,2018-04-26,2018,4,April,Ashmi,"Madhya Pradesh",Indore,Clothing,Shirt,117,14,3
+B-25638,2018-04-26,2018,4,April,Parth,Maharashtra,Pune,Furniture,Bookcases,182,-11,3
+B-25638,2018-04-26,2018,4,April,Parth,Maharashtra,Pune,Furniture,Furnishings,880,97,8
+B-25638,2018-04-26,2018,4,April,Parth,Maharashtra,Pune,Clothing,Hankerchief,154,39,3
+B-25638,2018-04-26,2018,4,April,Parth,Maharashtra,Pune,Electronics,Printers,816,-96,3
+B-25639,2018-04-27,2018,4,April,Lisha,"Madhya Pradesh",Bhopal,Electronics,Phones,1629,-153,3
+B-25640,2018-04-27,2018,4,April,Paridhi,Rajasthan,Jaipur,Clothing,Trousers,68,-62,2
+B-25640,2018-04-27,2018,4,April,Paridhi,Rajasthan,Jaipur,Clothing,Hankerchief,314,-239,13
+B-25640,2018-04-27,2018,4,April,Paridhi,Rajasthan,Jaipur,Clothing,Saree,122,-47,4
+B-25641,2018-04-27,2018,4,April,Parishi,"West Bengal",Kolkata,Furniture,Furnishings,22,-6,1
+B-25642,2018-04-28,2018,4,April,Ajay,Karnataka,Bangalore,Clothing,Shirt,434,26,11
+B-25643,2018-04-29,2018,4,April,Kirti,"Jammu and Kashmir",Kashmir,Furniture,Bookcases,1061,-36,8
+B-25643,2018-04-29,2018,4,April,Kirti,"Jammu and Kashmir",Kashmir,Clothing,Hankerchief,50,-44,2
+B-25643,2018-04-29,2018,4,April,Kirti,"Jammu and Kashmir",Kashmir,Clothing,Shirt,37,-23,4
+B-25643,2018-04-29,2018,4,April,Kirti,"Jammu and Kashmir",Kashmir,Electronics,"Electronic Games",263,-63,2
+B-25643,2018-04-29,2018,4,April,Kirti,"Jammu and Kashmir",Kashmir,Electronics,"Electronic Games",36,-7,1
+B-25644,2018-04-30,2018,4,April,Mayank,Maharashtra,Mumbai,Furniture,Furnishings,76,-92,8
+B-25645,2018-05-01,2018,5,May,Yaanvi,"Madhya Pradesh",Indore,Electronics,Phones,273,-87,4
+B-25645,2018-05-01,2018,5,May,Yaanvi,"Madhya Pradesh",Indore,Clothing,T-shirt,86,0,4
+B-25645,2018-05-01,2018,5,May,Yaanvi,"Madhya Pradesh",Indore,Electronics,Printers,133,-42,1
+B-25645,2018-05-01,2018,5,May,Yaanvi,"Madhya Pradesh",Indore,Electronics,Phones,183,-66,5
+B-25646,2018-05-01,2018,5,May,Sonal,Bihar,Patna,Clothing,Saree,20,-8,2
+B-25647,2018-05-03,2018,5,May,Sharda,Kerala,Thiruvananthapuram,Clothing,Saree,42,-6,4
+B-25648,2018-05-04,2018,5,May,Aditya,Punjab,Chandigarh,Electronics,Phones,100,-23,1
+B-25648,2018-05-04,2018,5,May,Aditya,Punjab,Chandigarh,Clothing,T-shirt,30,13,1
+B-25648,2018-05-04,2018,5,May,Aditya,Punjab,Chandigarh,Clothing,Saree,55,-26,4
+B-25648,2018-05-04,2018,5,May,Aditya,Punjab,Chandigarh,Clothing,Saree,130,-41,4
+B-25649,2018-05-05,2018,5,May,Rachna,Haryana,Chandigarh,Clothing,Stole,27,-25,2
+B-25650,2018-05-06,2018,5,May,Chirag,Maharashtra,Mumbai,Electronics,Printers,245,-78,2
+B-25650,2018-05-06,2018,5,May,Chirag,Maharashtra,Mumbai,Clothing,Saree,211,-105,2
+B-25650,2018-05-06,2018,5,May,Chirag,Maharashtra,Mumbai,Clothing,Saree,31,-2,2
+B-25650,2018-05-06,2018,5,May,Chirag,Maharashtra,Mumbai,Clothing,Stole,28,-26,2
+B-25650,2018-05-06,2018,5,May,Chirag,Maharashtra,Mumbai,Clothing,Saree,512,-225,5
+B-25650,2018-05-06,2018,5,May,Chirag,Maharashtra,Mumbai,Electronics,"Electronic Games",925,-447,5
+B-25650,2018-05-06,2018,5,May,Chirag,Maharashtra,Mumbai,Clothing,Saree,238,20,2
+B-25650,2018-05-06,2018,5,May,Chirag,Maharashtra,Mumbai,Electronics,Phones,351,-47,8
+B-25650,2018-05-06,2018,5,May,Chirag,Maharashtra,Mumbai,Clothing,Trousers,269,111,3
+B-25651,2018-05-07,2018,5,May,Anurag,"Madhya Pradesh",Indore,Furniture,Bookcases,200,-60,4
+B-25651,2018-05-07,2018,5,May,Anurag,"Madhya Pradesh",Indore,Clothing,Stole,44,-8,3
+B-25651,2018-05-07,2018,5,May,Anurag,"Madhya Pradesh",Indore,Clothing,Leggings,7,0,1
+B-25651,2018-05-07,2018,5,May,Anurag,"Madhya Pradesh",Indore,Clothing,Skirt,11,-4,2
+B-25651,2018-05-07,2018,5,May,Anurag,"Madhya Pradesh",Indore,Clothing,T-shirt,16,-10,2
+B-25651,2018-05-07,2018,5,May,Anurag,"Madhya Pradesh",Indore,Furniture,Chairs,172,-103,3
+B-25651,2018-05-07,2018,5,May,Anurag,"Madhya Pradesh",Indore,Clothing,Shirt,49,3,1
+B-25651,2018-05-07,2018,5,May,Anurag,"Madhya Pradesh",Indore,Furniture,Chairs,823,-18,7
+B-25651,2018-05-07,2018,5,May,Anurag,"Madhya Pradesh",Indore,Clothing,Saree,23,4,1
+B-25651,2018-05-07,2018,5,May,Anurag,"Madhya Pradesh",Indore,Clothing,Saree,457,-41,4
+B-25652,2018-05-08,2018,5,May,Tushina,Goa,Goa,Clothing,Skirt,24,-21,7
+B-25652,2018-05-08,2018,5,May,Tushina,Goa,Goa,Clothing,Hankerchief,25,-2,5
+B-25652,2018-05-08,2018,5,May,Tushina,Goa,Goa,Electronics,Accessories,174,-70,3
+B-25652,2018-05-08,2018,5,May,Tushina,Goa,Goa,Clothing,Saree,206,-206,3
+B-25652,2018-05-08,2018,5,May,Tushina,Goa,Goa,Clothing,Leggings,21,-13,3
+B-25652,2018-05-08,2018,5,May,Tushina,Goa,Goa,Clothing,Leggings,34,-6,4
+B-25652,2018-05-08,2018,5,May,Tushina,Goa,Goa,Clothing,Hankerchief,9,-6,2
+B-25653,2018-05-08,2018,5,May,Farah,Nagaland,Kohima,Electronics,Printers,1279,-640,8
+B-25653,2018-05-08,2018,5,May,Farah,Nagaland,Kohima,Clothing,Saree,28,-3,2
+B-25653,2018-05-08,2018,5,May,Farah,Nagaland,Kohima,Electronics,Phones,427,-50,7
+B-25653,2018-05-08,2018,5,May,Farah,Nagaland,Kohima,Electronics,Accessories,168,-10,3
+B-25653,2018-05-08,2018,5,May,Farah,Nagaland,Kohima,Furniture,Chairs,1327,318,8
+B-25653,2018-05-08,2018,5,May,Farah,Nagaland,Kohima,Electronics,Phones,195,-117,5
+B-25653,2018-05-08,2018,5,May,Farah,Nagaland,Kohima,Electronics,Accessories,115,25,1
+B-25653,2018-05-08,2018,5,May,Farah,Nagaland,Kohima,Electronics,Printers,668,-31,3
+B-25653,2018-05-08,2018,5,May,Farah,Nagaland,Kohima,Electronics,Accessories,227,102,8
+B-25654,2018-05-10,2018,5,May,Sabah,Maharashtra,Mumbai,Clothing,Hankerchief,34,12,3
+B-25654,2018-05-10,2018,5,May,Sabah,Maharashtra,Mumbai,Clothing,Saree,229,-23,2
+B-25654,2018-05-10,2018,5,May,Sabah,Maharashtra,Mumbai,Clothing,Saree,54,-3,3
+B-25654,2018-05-10,2018,5,May,Sabah,Maharashtra,Mumbai,Electronics,"Electronic Games",269,-86,2
+B-25654,2018-05-10,2018,5,May,Sabah,Maharashtra,Mumbai,Furniture,Furnishings,122,-21,3
+B-25654,2018-05-10,2018,5,May,Sabah,Maharashtra,Mumbai,Clothing,Stole,105,46,2
+B-25654,2018-05-10,2018,5,May,Sabah,Maharashtra,Mumbai,Electronics,Printers,450,-90,3
+B-25654,2018-05-10,2018,5,May,Sabah,Maharashtra,Mumbai,Furniture,Furnishings,121,-17,3
+B-25655,2018-05-11,2018,5,May,Nida,"Madhya Pradesh",Indore,Clothing,Hankerchief,44,-26,3
+B-25655,2018-05-11,2018,5,May,Nida,"Madhya Pradesh",Indore,Clothing,Hankerchief,7,-4,3
+B-25655,2018-05-11,2018,5,May,Nida,"Madhya Pradesh",Indore,Clothing,Saree,396,-31,9
+B-25655,2018-05-11,2018,5,May,Nida,"Madhya Pradesh",Indore,Clothing,Trousers,97,-62,2
+B-25655,2018-05-11,2018,5,May,Nida,"Madhya Pradesh",Indore,Clothing,Saree,110,-68,4
+B-25655,2018-05-11,2018,5,May,Nida,"Madhya Pradesh",Indore,Furniture,Chairs,312,-312,7
+B-25655,2018-05-11,2018,5,May,Nida,"Madhya Pradesh",Indore,Clothing,Skirt,9,-6,2
+B-25655,2018-05-11,2018,5,May,Nida,"Madhya Pradesh",Indore,Clothing,Hankerchief,6,-3,1
+B-25655,2018-05-11,2018,5,May,Nida,"Madhya Pradesh",Indore,Clothing,Skirt,74,23,8
+B-25656,2018-05-11,2018,5,May,Priyanka,Maharashtra,Pune,Clothing,Saree,534,0,3
+B-25656,2018-05-11,2018,5,May,Priyanka,Maharashtra,Pune,Clothing,Stole,30,-5,5
+B-25656,2018-05-11,2018,5,May,Priyanka,Maharashtra,Pune,Clothing,Saree,61,-23,2
+B-25656,2018-05-11,2018,5,May,Priyanka,Maharashtra,Pune,Clothing,Hankerchief,6,3,1
+B-25656,2018-05-11,2018,5,May,Priyanka,Maharashtra,Pune,Clothing,Hankerchief,24,-1,2
+B-25656,2018-05-11,2018,5,May,Priyanka,Maharashtra,Pune,Clothing,Hankerchief,56,18,2
+B-25656,2018-05-11,2018,5,May,Priyanka,Maharashtra,Pune,Clothing,Saree,406,126,2
+B-25656,2018-05-11,2018,5,May,Priyanka,Maharashtra,Pune,Electronics,"Electronic Games",624,37,2
+B-25656,2018-05-11,2018,5,May,Priyanka,Maharashtra,Pune,Clothing,Skirt,101,18,9
+B-25656,2018-05-11,2018,5,May,Priyanka,Maharashtra,Pune,Clothing,Saree,1389,680,7
+B-25656,2018-05-11,2018,5,May,Priyanka,Maharashtra,Pune,Electronics,Printers,651,169,5
+B-25656,2018-05-11,2018,5,May,Priyanka,Maharashtra,Pune,Clothing,Hankerchief,13,-1,3
+B-25657,2018-05-13,2018,5,May,Tulika,"Madhya Pradesh",Bhopal,Electronics,"Electronic Games",1021,-48,4
+B-25657,2018-05-13,2018,5,May,Tulika,"Madhya Pradesh",Bhopal,Clothing,Saree,32,-22,5
+B-25657,2018-05-13,2018,5,May,Tulika,"Madhya Pradesh",Bhopal,Electronics,Phones,332,-43,6
+B-25657,2018-05-13,2018,5,May,Tulika,"Madhya Pradesh",Bhopal,Furniture,Chairs,288,-180,4
+B-25658,2018-05-14,2018,5,May,Shefali,Rajasthan,Jaipur,Clothing,T-shirt,27,9,2
+B-25659,2018-05-15,2018,5,May,Sanskriti,"West Bengal",Kolkata,Clothing,T-shirt,148,72,7
+B-25660,2018-05-16,2018,5,May,Shruti,Karnataka,Bangalore,Clothing,Saree,245,-78,3
+B-25661,2018-05-17,2018,5,May,Subhashree,"Jammu and Kashmir",Kashmir,Clothing,Hankerchief,19,-15,3
+B-25661,2018-05-17,2018,5,May,Subhashree,"Jammu and Kashmir",Kashmir,Furniture,Chairs,224,-81,3
+B-25661,2018-05-17,2018,5,May,Subhashree,"Jammu and Kashmir",Kashmir,Furniture,Chairs,58,-42,2
+B-25661,2018-05-17,2018,5,May,Subhashree,"Jammu and Kashmir",Kashmir,Furniture,Chairs,145,-104,5
+B-25661,2018-05-17,2018,5,May,Subhashree,"Jammu and Kashmir",Kashmir,Furniture,Chairs,55,-33,2
+B-25661,2018-05-17,2018,5,May,Subhashree,"Jammu and Kashmir",Kashmir,Clothing,Hankerchief,7,-1,2
+B-25662,2018-05-17,2018,5,May,Sweta,Maharashtra,Mumbai,Clothing,T-shirt,24,-2,2
+B-25662,2018-05-17,2018,5,May,Sweta,Maharashtra,Mumbai,Electronics,"Electronic Games",86,-21,1
+B-25662,2018-05-17,2018,5,May,Sweta,Maharashtra,Mumbai,Furniture,Furnishings,385,-77,11
+B-25663,2018-05-19,2018,5,May,Pournamasi,"Madhya Pradesh",Indore,Electronics,Printers,294,138,2
+B-25664,2018-05-20,2018,5,May,Pratyusmita,Bihar,Patna,Electronics,Phones,444,-200,4
+B-25664,2018-05-20,2018,5,May,Pratyusmita,Bihar,Patna,Electronics,Phones,785,52,2
+B-25664,2018-05-20,2018,5,May,Pratyusmita,Bihar,Patna,Electronics,Phones,258,-27,2
+B-25664,2018-05-20,2018,5,May,Pratyusmita,Bihar,Patna,Furniture,Bookcases,83,-48,1
+B-25665,2018-05-21,2018,5,May,Chayanika,Kerala,Thiruvananthapuram,Electronics,Accessories,166,-113,4
+B-25666,2018-05-22,2018,5,May,Tanvi,Punjab,Chandigarh,Electronics,"Electronic Games",934,-916,7
+B-25667,2018-05-23,2018,5,May,Anjali,Haryana,Chandigarh,Clothing,Hankerchief,11,-2,4
+B-25667,2018-05-23,2018,5,May,Anjali,Haryana,Chandigarh,Clothing,Skirt,41,6,5
+B-25667,2018-05-23,2018,5,May,Anjali,Haryana,Chandigarh,Clothing,Saree,344,-34,3
+B-25667,2018-05-23,2018,5,May,Anjali,Haryana,Chandigarh,Electronics,Printers,1030,206,8
+B-25667,2018-05-23,2018,5,May,Anjali,Haryana,Chandigarh,Furniture,Bookcases,516,69,4
+B-25668,2018-05-24,2018,5,May,Rhea,"Himachal Pradesh",Simla,Furniture,Furnishings,123,17,3
+B-25669,2018-05-25,2018,5,May,Piyali,Sikkim,Gangtok,Furniture,Tables,610,-66,2
+B-25670,2018-05-25,2018,5,May,Charika,Goa,Goa,Clothing,Stole,74,29,3
+B-25670,2018-05-25,2018,5,May,Charika,Goa,Goa,Clothing,Hankerchief,24,1,2
+B-25670,2018-05-25,2018,5,May,Charika,Goa,Goa,Clothing,Hankerchief,14,2,1
+B-25670,2018-05-25,2018,5,May,Charika,Goa,Goa,Furniture,Bookcases,656,-36,2
+B-25671,2018-05-27,2018,5,May,Mitali,Nagaland,Kohima,Clothing,Trousers,832,0,3
+B-25672,2018-05-28,2018,5,May,Akanksha,"Andhra Pradesh",Hyderabad,Clothing,Stole,27,-15,1
+B-25673,2018-05-28,2018,5,May,Arsheen,Gujarat,Ahmedabad,Clothing,Saree,143,-124,5
+B-25673,2018-05-28,2018,5,May,Arsheen,Gujarat,Ahmedabad,Clothing,Saree,44,-17,5
+B-25673,2018-05-28,2018,5,May,Arsheen,Gujarat,Ahmedabad,Clothing,Shirt,45,-2,4
+B-25673,2018-05-28,2018,5,May,Arsheen,Gujarat,Ahmedabad,Clothing,Saree,16,-1,1
+B-25673,2018-05-28,2018,5,May,Arsheen,Gujarat,Ahmedabad,Clothing,T-shirt,37,-5,3
+B-25674,2018-05-28,2018,5,May,Mahima,Maharashtra,Pune,Clothing,Skirt,17,-12,5
+B-25675,2018-05-31,2018,5,May,Shreya,"Madhya Pradesh",Bhopal,Clothing,Saree,929,-93,9
+B-25676,2018-06-01,2018,6,June,Chandni,Rajasthan,Jaipur,Electronics,"Electronic Games",342,-103,4
+B-25676,2018-06-01,2018,6,June,Chandni,Rajasthan,Jaipur,Clothing,Trousers,1263,-56,5
+B-25676,2018-06-01,2018,6,June,Chandni,Rajasthan,Jaipur,Furniture,Tables,674,-187,2
+B-25676,2018-06-01,2018,6,June,Chandni,Rajasthan,Jaipur,Clothing,Shirt,32,6,3
+B-25676,2018-06-01,2018,6,June,Chandni,Rajasthan,Jaipur,Clothing,Shirt,79,36,4
+B-25677,2018-06-02,2018,6,June,Ekta,"West Bengal",Kolkata,Electronics,Accessories,20,-2,1
+B-25678,2018-06-03,2018,6,June,Bathina,Karnataka,Bangalore,Clothing,Saree,64,-7,3
+B-25678,2018-06-03,2018,6,June,Bathina,Karnataka,Bangalore,Clothing,Skirt,7,-3,2
+B-25678,2018-06-03,2018,6,June,Bathina,Karnataka,Bangalore,Electronics,Phones,327,-39,1
+B-25678,2018-06-03,2018,6,June,Bathina,Karnataka,Bangalore,Clothing,Shirt,27,-25,2
+B-25679,2018-06-04,2018,6,June,Avni,Maharashtra,Mumbai,Clothing,Saree,76,-50,1
+B-25680,2018-06-04,2018,6,June,Aayushi,"Madhya Pradesh",Indore,Clothing,Saree,73,-25,3
+B-25681,2018-06-04,2018,6,June,Bhawna,"Madhya Pradesh",Indore,Electronics,Accessories,68,-27,3
+B-25681,2018-06-04,2018,6,June,Bhawna,"Madhya Pradesh",Indore,Clothing,Trousers,523,204,7
+B-25681,2018-06-04,2018,6,June,Bhawna,"Madhya Pradesh",Indore,Clothing,Saree,44,-3,1
+B-25681,2018-06-04,2018,6,June,Bhawna,"Madhya Pradesh",Indore,Furniture,Chairs,243,-14,2
+B-25681,2018-06-04,2018,6,June,Bhawna,"Madhya Pradesh",Indore,Electronics,Phones,1625,-77,3
+B-25681,2018-06-04,2018,6,June,Bhawna,"Madhya Pradesh",Indore,Electronics,"Electronic Games",1096,-658,7
+B-25682,2018-06-07,2018,6,June,Krutika,Bihar,Patna,Electronics,Phones,545,-73,11
+B-25683,2018-06-08,2018,6,June,Shreya,Kerala,Thiruvananthapuram,Electronics,Printers,433,26,3
+B-25683,2018-06-08,2018,6,June,Shreya,Kerala,Thiruvananthapuram,Electronics,Phones,245,-3,4
+B-25683,2018-06-08,2018,6,June,Shreya,Kerala,Thiruvananthapuram,Furniture,Furnishings,155,56,3
+B-25683,2018-06-08,2018,6,June,Shreya,Kerala,Thiruvananthapuram,Clothing,Stole,148,52,5
+B-25683,2018-06-08,2018,6,June,Shreya,Kerala,Thiruvananthapuram,Clothing,Saree,86,-55,6
+B-25684,2018-06-09,2018,6,June,Samiksha,Maharashtra,Mumbai,Furniture,Chairs,134,42,2
+B-25685,2018-06-10,2018,6,June,Sheetal,"Madhya Pradesh",Indore,Furniture,Furnishings,51,7,2
+B-25685,2018-06-10,2018,6,June,Sheetal,"Madhya Pradesh",Indore,Electronics,Phones,529,137,3
+B-25685,2018-06-10,2018,6,June,Sheetal,"Madhya Pradesh",Indore,Furniture,Furnishings,264,-30,3
+B-25685,2018-06-10,2018,6,June,Sheetal,"Madhya Pradesh",Indore,Clothing,Shirt,45,-2,4
+B-25686,2018-06-11,2018,6,June,Pooja,"Himachal Pradesh",Simla,Clothing,Saree,381,-13,2
+B-25686,2018-06-11,2018,6,June,Pooja,"Himachal Pradesh",Simla,Electronics,Printers,332,-503,3
+B-25686,2018-06-11,2018,6,June,Pooja,"Himachal Pradesh",Simla,Furniture,Tables,1829,-56,6
+B-25687,2018-06-11,2018,6,June,Sanjna,Maharashtra,Mumbai,Clothing,Stole,17,6,1
+B-25687,2018-06-11,2018,6,June,Sanjna,Maharashtra,Mumbai,Clothing,Saree,357,139,2
+B-25687,2018-06-11,2018,6,June,Sanjna,Maharashtra,Mumbai,Clothing,T-shirt,51,21,3
+B-25687,2018-06-11,2018,6,June,Sanjna,Maharashtra,Mumbai,Clothing,Saree,387,-213,5
+B-25687,2018-06-11,2018,6,June,Sanjna,Maharashtra,Mumbai,Clothing,Kurti,14,-1,4
+B-25688,2018-06-11,2018,6,June,Swetha,"Madhya Pradesh",Indore,Clothing,Saree,352,-345,5
+B-25689,2018-06-14,2018,6,June,Bhaggyasree,Maharashtra,Mumbai,Electronics,"Electronic Games",469,-459,3
+B-25689,2018-06-14,2018,6,June,Bhaggyasree,Maharashtra,Mumbai,Clothing,Stole,97,17,2
+B-25689,2018-06-14,2018,6,June,Bhaggyasree,Maharashtra,Mumbai,Clothing,Stole,149,36,3
+B-25690,2018-06-15,2018,6,June,Gunjan,"Madhya Pradesh",Indore,Clothing,Skirt,31,10,3
+B-25691,2018-06-16,2018,6,June,Akancha,Maharashtra,Mumbai,Clothing,Saree,714,56,4
+B-25691,2018-06-16,2018,6,June,Akancha,Maharashtra,Mumbai,Clothing,Stole,75,-25,3
+B-25691,2018-06-16,2018,6,June,Akancha,Maharashtra,Mumbai,Clothing,Stole,17,-9,3
+B-25692,2018-06-17,2018,6,June,Rashmi,"Madhya Pradesh",Indore,Furniture,Furnishings,141,28,7
+B-25693,2018-06-18,2018,6,June,Parna,"Madhya Pradesh",Bhopal,Clothing,Hankerchief,76,-72,9
+B-25693,2018-06-18,2018,6,June,Parna,"Madhya Pradesh",Bhopal,Clothing,Saree,632,-316,6
+B-25693,2018-06-18,2018,6,June,Parna,"Madhya Pradesh",Bhopal,Clothing,Saree,32,-16,6
+B-25693,2018-06-18,2018,6,June,Parna,"Madhya Pradesh",Bhopal,Electronics,Phones,68,-30,1
+B-25693,2018-06-18,2018,6,June,Parna,"Madhya Pradesh",Bhopal,Clothing,T-shirt,82,-39,5
+B-25693,2018-06-18,2018,6,June,Parna,"Madhya Pradesh",Bhopal,Electronics,Phones,72,-49,1
+B-25693,2018-06-18,2018,6,June,Parna,"Madhya Pradesh",Bhopal,Clothing,Skirt,13,-13,2
+B-25694,2018-06-18,2018,6,June,Subhasmita,Rajasthan,Jaipur,Clothing,T-shirt,167,43,7
+B-25695,2018-06-18,2018,6,June,Suhani,"West Bengal",Kolkata,Clothing,Shirt,171,14,9
+B-25696,2018-06-21,2018,6,June,Noopur,Karnataka,Bangalore,Electronics,Phones,117,-6,3
+B-25696,2018-06-21,2018,6,June,Noopur,Karnataka,Bangalore,Clothing,Saree,116,-4,1
+B-25696,2018-06-21,2018,6,June,Noopur,Karnataka,Bangalore,Electronics,Printers,887,80,3
+B-25696,2018-06-21,2018,6,June,Noopur,Karnataka,Bangalore,Clothing,Saree,275,-275,4
+B-25696,2018-06-21,2018,6,June,Noopur,Karnataka,Bangalore,Clothing,Kurti,44,7,3
+B-25696,2018-06-21,2018,6,June,Noopur,Karnataka,Bangalore,Clothing,Saree,168,-9,3
+B-25697,2018-06-22,2018,6,June,Vijay,"Jammu and Kashmir",Kashmir,Electronics,Accessories,114,8,3
+B-25697,2018-06-22,2018,6,June,Vijay,"Jammu and Kashmir",Kashmir,Electronics,Printers,1300,-16,8
+B-25697,2018-06-22,2018,6,June,Vijay,"Jammu and Kashmir",Kashmir,Clothing,Skirt,4,-3,1
+B-25697,2018-06-22,2018,6,June,Vijay,"Jammu and Kashmir",Kashmir,Electronics,Phones,73,-7,1
+B-25697,2018-06-22,2018,6,June,Vijay,"Jammu and Kashmir",Kashmir,Clothing,Stole,67,-42,3
+B-25697,2018-06-22,2018,6,June,Vijay,"Jammu and Kashmir",Kashmir,Electronics,Printers,322,-193,5
+B-25697,2018-06-22,2018,6,June,Vijay,"Jammu and Kashmir",Kashmir,Clothing,Trousers,115,-39,3
+B-25698,2018-06-23,2018,6,June,Amisha,"Tamil Nadu",Chennai,Clothing,Kurti,87,-83,5
+B-25698,2018-06-23,2018,6,June,Amisha,"Tamil Nadu",Chennai,Clothing,Hankerchief,27,-6,4
+B-25698,2018-06-23,2018,6,June,Amisha,"Tamil Nadu",Chennai,Clothing,Saree,207,-153,3
+B-25698,2018-06-23,2018,6,June,Amisha,"Tamil Nadu",Chennai,Furniture,Chairs,516,-392,8
+B-25698,2018-06-23,2018,6,June,Amisha,"Tamil Nadu",Chennai,Clothing,Hankerchief,7,-2,1
+B-25698,2018-06-23,2018,6,June,Amisha,"Tamil Nadu",Chennai,Electronics,Phones,65,-16,2
+B-25699,2018-06-24,2018,6,June,Kritika,"Uttar Pradesh",Lucknow,Furniture,Furnishings,20,-22,1
+B-25699,2018-06-24,2018,6,June,Kritika,"Uttar Pradesh",Lucknow,Clothing,Stole,49,-31,2
+B-25699,2018-06-24,2018,6,June,Kritika,"Uttar Pradesh",Lucknow,Clothing,Leggings,34,-13,5
+B-25699,2018-06-24,2018,6,June,Kritika,"Uttar Pradesh",Lucknow,Electronics,Accessories,21,-5,1
+B-25700,2018-06-25,2018,6,June,Shubhi,Maharashtra,Mumbai,Clothing,Shirt,129,-75,5
+B-25700,2018-06-25,2018,6,June,Shubhi,Maharashtra,Mumbai,Clothing,Stole,44,-32,3
+B-25700,2018-06-25,2018,6,June,Shubhi,Maharashtra,Mumbai,Clothing,Hankerchief,7,-3,2
+B-25701,2018-06-26,2018,6,June,Maithilee,"Madhya Pradesh",Indore,Clothing,Skirt,10,-8,2
+B-25701,2018-06-26,2018,6,June,Maithilee,"Madhya Pradesh",Indore,Clothing,Shirt,33,-29,3
+B-25701,2018-06-26,2018,6,June,Maithilee,"Madhya Pradesh",Indore,Furniture,Chairs,98,-45,2
+B-25701,2018-06-26,2018,6,June,Maithilee,"Madhya Pradesh",Indore,Clothing,Hankerchief,33,-12,5
+B-25702,2018-06-27,2018,6,June,Shaily,Maharashtra,Mumbai,Clothing,Shirt,75,0,3
+B-25702,2018-06-27,2018,6,June,Shaily,Maharashtra,Mumbai,Furniture,Chairs,424,-17,9
+B-25702,2018-06-27,2018,6,June,Shaily,Maharashtra,Mumbai,Clothing,Saree,31,-3,4
+B-25702,2018-06-27,2018,6,June,Shaily,Maharashtra,Mumbai,Furniture,Tables,941,-203,3
+B-25702,2018-06-27,2018,6,June,Shaily,Maharashtra,Mumbai,Clothing,Saree,306,-147,3
+B-25703,2018-06-28,2018,6,June,Ekta,"Madhya Pradesh",Indore,Furniture,Furnishings,42,-23,2
+B-25703,2018-06-28,2018,6,June,Ekta,"Madhya Pradesh",Indore,Clothing,Stole,17,-3,2
+B-25703,2018-06-28,2018,6,June,Ekta,"Madhya Pradesh",Indore,Clothing,Hankerchief,32,-5,5
+B-25703,2018-06-28,2018,6,June,Ekta,"Madhya Pradesh",Indore,Clothing,Hankerchief,231,-190,9
+B-25703,2018-06-28,2018,6,June,Ekta,"Madhya Pradesh",Indore,Clothing,Kurti,22,-15,4
+B-25703,2018-06-28,2018,6,June,Ekta,"Madhya Pradesh",Indore,Clothing,Saree,97,-45,4
+B-25703,2018-06-28,2018,6,June,Ekta,"Madhya Pradesh",Indore,Clothing,Saree,47,-27,4
+B-25703,2018-06-28,2018,6,June,Ekta,"Madhya Pradesh",Indore,Clothing,Shirt,186,-141,9
+B-25704,2018-06-29,2018,6,June,Riya,Maharashtra,Mumbai,Electronics,Accessories,126,-63,3
+B-25704,2018-06-29,2018,6,June,Riya,Maharashtra,Mumbai,Electronics,Phones,102,0,3
+B-25705,2018-06-30,2018,6,June,Shweta,"Madhya Pradesh",Indore,Electronics,"Electronic Games",46,0,2
+B-25706,2018-07-01,2018,7,July,Swetlana,Goa,Goa,Clothing,Stole,31,-11,4
+B-25707,2018-07-01,2018,7,July,Shivani,Maharashtra,Mumbai,Clothing,Stole,8,-6,1
+B-25708,2018-07-01,2018,7,July,Kishwar,"Madhya Pradesh",Indore,Furniture,Furnishings,191,13,8
+B-25708,2018-07-01,2018,7,July,Kishwar,"Madhya Pradesh",Indore,Electronics,Phones,709,-100,5
+B-25708,2018-07-01,2018,7,July,Kishwar,"Madhya Pradesh",Indore,Clothing,Stole,81,-51,7
+B-25708,2018-07-01,2018,7,July,Kishwar,"Madhya Pradesh",Indore,Clothing,Stole,32,-8,2
+B-25709,2018-07-01,2018,7,July,Aakanksha,"Madhya Pradesh",Indore,Clothing,Saree,33,-12,7
+B-25709,2018-07-01,2018,7,July,Aakanksha,"Madhya Pradesh",Indore,Furniture,Chairs,41,-6,1
+B-25710,2018-07-05,2018,7,July,Megha,Maharashtra,Pune,Furniture,Furnishings,216,-38,6
+B-25710,2018-07-05,2018,7,July,Megha,Maharashtra,Pune,Furniture,Furnishings,616,-69,7
+B-25710,2018-07-05,2018,7,July,Megha,Maharashtra,Pune,Clothing,Leggings,10,-1,1
+B-25710,2018-07-05,2018,7,July,Megha,Maharashtra,Pune,Clothing,Skirt,25,0,4
+B-25710,2018-07-05,2018,7,July,Megha,Maharashtra,Pune,Clothing,T-shirt,53,-18,4
+B-25710,2018-07-05,2018,7,July,Megha,Maharashtra,Pune,Clothing,T-shirt,13,-8,1
+B-25711,2018-07-06,2018,7,July,Sakshi,"Madhya Pradesh",Bhopal,Clothing,Hankerchief,100,-58,4
+B-25712,2018-07-07,2018,7,July,Adhvaita,Rajasthan,Jaipur,Electronics,Phones,193,-275,3
+B-25713,2018-07-08,2018,7,July,Raksha,"West Bengal",Kolkata,Furniture,Chairs,158,-63,4
+B-25714,2018-07-09,2018,7,July,Stuti,Karnataka,Bangalore,Clothing,Hankerchief,11,-5,2
+B-25714,2018-07-09,2018,7,July,Stuti,Karnataka,Bangalore,Clothing,Shirt,340,20,7
+B-25715,2018-07-10,2018,7,July,Srishti,"Jammu and Kashmir",Kashmir,Electronics,Phones,416,137,3
+B-25716,2018-07-11,2018,7,July,Surabhi,"Tamil Nadu",Chennai,Clothing,Saree,58,0,4
+B-25717,2018-07-12,2018,7,July,Manshul,"Uttar Pradesh",Lucknow,Clothing,Saree,561,212,3
+B-25717,2018-07-12,2018,7,July,Manshul,"Uttar Pradesh",Lucknow,Clothing,Saree,138,-3,5
+B-25717,2018-07-12,2018,7,July,Manshul,"Uttar Pradesh",Lucknow,Clothing,Shirt,90,17,3
+B-25717,2018-07-12,2018,7,July,Manshul,"Uttar Pradesh",Lucknow,Furniture,Chairs,55,-33,2
+B-25718,2018-07-12,2018,7,July,Anjali,Maharashtra,Mumbai,Furniture,Bookcases,371,115,1
+B-25718,2018-07-12,2018,7,July,Anjali,Maharashtra,Mumbai,Furniture,Bookcases,460,31,3
+B-25719,2018-07-12,2018,7,July,Rashmi,"Madhya Pradesh",Indore,Clothing,Stole,29,10,2
+B-25720,2018-07-15,2018,7,July,Namrata,Punjab,Chandigarh,Furniture,Chairs,30,-35,1
+B-25721,2018-07-16,2018,7,July,Anchal,Haryana,Chandigarh,Clothing,Skirt,29,-18,7
+B-25721,2018-07-16,2018,7,July,Anchal,Haryana,Chandigarh,Clothing,Shirt,191,51,5
+B-25721,2018-07-16,2018,7,July,Anchal,Haryana,Chandigarh,Electronics,Phones,149,-40,2
+B-25722,2018-07-17,2018,7,July,Inderpreet,"Himachal Pradesh",Simla,Clothing,Stole,48,-8,8
+B-25723,2018-07-18,2018,7,July,Wale,Maharashtra,Mumbai,Clothing,Stole,26,-24,1
+B-25723,2018-07-18,2018,7,July,Wale,Maharashtra,Mumbai,Clothing,Stole,16,-12,2
+B-25723,2018-07-18,2018,7,July,Wale,Maharashtra,Mumbai,Clothing,Leggings,12,-7,2
+B-25723,2018-07-18,2018,7,July,Wale,Maharashtra,Mumbai,Electronics,"Electronic Games",76,-54,3
+B-25724,2018-07-19,2018,7,July,Sheetal,"Madhya Pradesh",Indore,Furniture,Bookcases,168,-51,2
+B-25725,2018-07-20,2018,7,July,Anisha,Nagaland,Kohima,Clothing,Hankerchief,23,-5,7
+B-25725,2018-07-20,2018,7,July,Anisha,Nagaland,Kohima,Clothing,Stole,26,-5,2
+B-25725,2018-07-20,2018,7,July,Anisha,Nagaland,Kohima,Electronics,"Electronic Games",144,-7,4
+B-25726,2018-07-21,2018,7,July,Kiran,Maharashtra,Mumbai,Furniture,Bookcases,490,-128,8
+B-25727,2018-07-22,2018,7,July,Turumella,"Madhya Pradesh",Indore,Clothing,Leggings,57,-48,6
+B-25727,2018-07-22,2018,7,July,Turumella,"Madhya Pradesh",Indore,Clothing,Trousers,327,114,4
+B-25728,2018-07-22,2018,7,July,Ameesha,Maharashtra,Pune,Electronics,Printers,1055,264,4
+B-25728,2018-07-22,2018,7,July,Ameesha,Maharashtra,Pune,Electronics,Phones,771,-424,2
+B-25728,2018-07-22,2018,7,July,Ameesha,Maharashtra,Pune,Clothing,Saree,322,-113,4
+B-25729,2018-07-22,2018,7,July,Madhulika,"Madhya Pradesh",Bhopal,Electronics,Phones,1549,-439,4
+B-25730,2018-07-22,2018,7,July,Rishabh,Rajasthan,Jaipur,Electronics,Phones,1145,-706,3
+B-25730,2018-07-22,2018,7,July,Rishabh,Rajasthan,Jaipur,Furniture,Chairs,473,42,4
+B-25730,2018-07-22,2018,7,July,Rishabh,Rajasthan,Jaipur,Clothing,Stole,96,22,5
+B-25730,2018-07-22,2018,7,July,Rishabh,Rajasthan,Jaipur,Clothing,Hankerchief,18,8,2
+B-25730,2018-07-22,2018,7,July,Rishabh,Rajasthan,Jaipur,Electronics,Accessories,187,30,4
+B-25730,2018-07-22,2018,7,July,Rishabh,Rajasthan,Jaipur,Furniture,Chairs,83,-81,3
+B-25731,2018-07-26,2018,7,July,Akash,"West Bengal",Kolkata,Furniture,Furnishings,131,-154,8
+B-25732,2018-07-27,2018,7,July,Anubhaw,Karnataka,Bangalore,Clothing,Stole,16,-5,2
+B-25733,2018-07-28,2018,7,July,Dhirajendu,Maharashtra,Mumbai,Clothing,Stole,43,-43,7
+B-25733,2018-07-28,2018,7,July,Dhirajendu,Maharashtra,Mumbai,Clothing,Stole,30,-10,2
+B-25733,2018-07-28,2018,7,July,Dhirajendu,Maharashtra,Mumbai,Clothing,Hankerchief,23,-6,4
+B-25734,2018-07-29,2018,7,July,Pranav,"Madhya Pradesh",Indore,Electronics,"Electronic Games",108,-19,3
+B-25735,2018-07-30,2018,7,July,Arindam,"Uttar Pradesh",Lucknow,Clothing,Hankerchief,12,-2,3
+B-25735,2018-07-30,2018,7,July,Arindam,"Uttar Pradesh",Lucknow,Clothing,Skirt,7,-1,2
+B-25735,2018-07-30,2018,7,July,Arindam,"Uttar Pradesh",Lucknow,Clothing,Hankerchief,15,-7,1
+B-25736,2018-07-31,2018,7,July,Akshat,Maharashtra,Mumbai,Clothing,Skirt,31,-7,5
+B-25737,2018-08-01,2018,8,August,Shubham,"Madhya Pradesh",Indore,Clothing,Trousers,187,-15,3
+B-25738,2018-08-02,2018,8,August,Ayush,Punjab,Chandigarh,Furniture,Furnishings,70,-14,2
+B-25738,2018-08-02,2018,8,August,Ayush,Punjab,Chandigarh,Clothing,Saree,72,-6,3
+B-25738,2018-08-02,2018,8,August,Ayush,Punjab,Chandigarh,Clothing,Saree,1069,0,6
+B-25738,2018-08-02,2018,8,August,Ayush,Punjab,Chandigarh,Electronics,Phones,148,-91,2
+B-25739,2018-08-03,2018,8,August,Daksh,Haryana,Chandigarh,Furniture,Chairs,133,-56,2
+B-25740,2018-08-03,2018,8,August,Rane,Maharashtra,Mumbai,Clothing,Stole,40,-37,3
+B-25740,2018-08-03,2018,8,August,Rane,Maharashtra,Mumbai,Clothing,Skirt,7,0,2
+B-25740,2018-08-03,2018,8,August,Rane,Maharashtra,Mumbai,Clothing,Saree,58,-8,2
+B-25741,2018-08-03,2018,8,August,Navdeep,"Madhya Pradesh",Indore,Electronics,"Electronic Games",482,-6,7
+B-25742,2018-08-03,2018,8,August,Ashwin,Goa,Goa,Clothing,Skirt,11,-8,2
+B-25743,2018-08-07,2018,8,August,Aman,Nagaland,Kohima,Clothing,Saree,143,-124,5
+B-25743,2018-08-07,2018,8,August,Aman,Nagaland,Kohima,Clothing,Saree,9,-5,1
+B-25743,2018-08-07,2018,8,August,Aman,Nagaland,Kohima,Clothing,Trousers,503,-56,2
+B-25743,2018-08-07,2018,8,August,Aman,Nagaland,Kohima,Clothing,Stole,74,-51,3
+B-25743,2018-08-07,2018,8,August,Aman,Nagaland,Kohima,Clothing,Hankerchief,56,0,4
+B-25744,2018-08-08,2018,8,August,Devendra,"Andhra Pradesh",Hyderabad,Electronics,Printers,373,-254,6
+B-25745,2018-08-09,2018,8,August,Kartik,Gujarat,Ahmedabad,Clothing,Stole,44,-8,3
+B-25745,2018-08-09,2018,8,August,Kartik,Gujarat,Ahmedabad,Clothing,Saree,296,-225,11
+B-25745,2018-08-09,2018,8,August,Kartik,Gujarat,Ahmedabad,Furniture,Bookcases,670,15,5
+B-25745,2018-08-09,2018,8,August,Kartik,Gujarat,Ahmedabad,Furniture,Furnishings,132,-79,5
+B-25746,2018-08-10,2018,8,August,Shivam,Maharashtra,Pune,Clothing,Saree,87,16,2
+B-25747,2018-08-11,2018,8,August,Harsh,"Madhya Pradesh",Bhopal,Furniture,Bookcases,877,395,2
+B-25748,2018-08-12,2018,8,August,Nitant,Rajasthan,Jaipur,Clothing,Shirt,141,10,4
+B-25748,2018-08-12,2018,8,August,Nitant,Rajasthan,Jaipur,Electronics,Phones,224,58,3
+B-25748,2018-08-12,2018,8,August,Nitant,Rajasthan,Jaipur,Clothing,Leggings,8,-1,2
+B-25748,2018-08-12,2018,8,August,Nitant,Rajasthan,Jaipur,Electronics,"Electronic Games",47,-21,2
+B-25749,2018-08-13,2018,8,August,Ayush,Maharashtra,Mumbai,Furniture,Bookcases,1052,-82,3
+B-25750,2018-08-14,2018,8,August,Priyanshu,"Madhya Pradesh",Indore,Furniture,Chairs,212,-24,2
+B-25750,2018-08-14,2018,8,August,Priyanshu,"Madhya Pradesh",Indore,Clothing,Skirt,42,-15,12
+B-25750,2018-08-14,2018,8,August,Priyanshu,"Madhya Pradesh",Indore,Clothing,Saree,208,-25,2
+B-25750,2018-08-14,2018,8,August,Priyanshu,"Madhya Pradesh",Indore,Clothing,Stole,22,-12,3
+B-25750,2018-08-14,2018,8,August,Priyanshu,"Madhya Pradesh",Indore,Furniture,Furnishings,539,-146,7
+B-25750,2018-08-14,2018,8,August,Priyanshu,"Madhya Pradesh",Indore,Furniture,Furnishings,78,-6,2
+B-25750,2018-08-14,2018,8,August,Priyanshu,"Madhya Pradesh",Indore,Clothing,Saree,20,-18,2
+B-25750,2018-08-14,2018,8,August,Priyanshu,"Madhya Pradesh",Indore,Clothing,Shirt,19,-1,1
+B-25750,2018-08-14,2018,8,August,Priyanshu,"Madhya Pradesh",Indore,Furniture,Bookcases,73,-31,1
+B-25751,2018-08-14,2018,8,August,Nishant,Maharashtra,Mumbai,Clothing,Kurti,10,-8,1
+B-25751,2018-08-14,2018,8,August,Nishant,Maharashtra,Mumbai,Clothing,Leggings,14,-3,2
+B-25751,2018-08-14,2018,8,August,Nishant,Maharashtra,Mumbai,Electronics,Phones,68,-56,2
+B-25751,2018-08-14,2018,8,August,Nishant,Maharashtra,Mumbai,Electronics,Phones,106,0,2
+B-25751,2018-08-14,2018,8,August,Nishant,Maharashtra,Mumbai,Clothing,Saree,43,-5,2
+B-25751,2018-08-14,2018,8,August,Nishant,Maharashtra,Mumbai,Clothing,Shirt,43,21,3
+B-25751,2018-08-14,2018,8,August,Nishant,Maharashtra,Mumbai,Electronics,"Electronic Games",534,5,2
+B-25751,2018-08-14,2018,8,August,Nishant,Maharashtra,Mumbai,Clothing,Hankerchief,32,7,3
+B-25751,2018-08-14,2018,8,August,Nishant,Maharashtra,Mumbai,Clothing,Hankerchief,65,-4,6
+B-25751,2018-08-14,2018,8,August,Nishant,Maharashtra,Mumbai,Electronics,"Electronic Games",221,-15,2
+B-25752,2018-08-14,2018,8,August,Vaibhav,"Madhya Pradesh",Indore,Furniture,Bookcases,1361,197,9
+B-25752,2018-08-14,2018,8,August,Vaibhav,"Madhya Pradesh",Indore,Electronics,"Electronic Games",761,266,9
+B-25752,2018-08-14,2018,8,August,Vaibhav,"Madhya Pradesh",Indore,Clothing,Stole,76,27,5
+B-25752,2018-08-14,2018,8,August,Vaibhav,"Madhya Pradesh",Indore,Clothing,T-shirt,91,15,6
+B-25752,2018-08-14,2018,8,August,Vaibhav,"Madhya Pradesh",Indore,Clothing,Hankerchief,8,-2,2
+B-25752,2018-08-14,2018,8,August,Vaibhav,"Madhya Pradesh",Indore,Electronics,Printers,735,-235,6
+B-25752,2018-08-14,2018,8,August,Vaibhav,"Madhya Pradesh",Indore,Furniture,Chairs,33,-27,1
+B-25753,2018-08-17,2018,8,August,Shivam,"Uttar Pradesh",Lucknow,Clothing,Kurti,62,-56,5
+B-25753,2018-08-17,2018,8,August,Shivam,"Uttar Pradesh",Lucknow,Clothing,Hankerchief,27,-20,2
+B-25753,2018-08-17,2018,8,August,Shivam,"Uttar Pradesh",Lucknow,Electronics,Accessories,65,-52,3
+B-25753,2018-08-17,2018,8,August,Shivam,"Uttar Pradesh",Lucknow,Furniture,Furnishings,47,-114,5
+B-25753,2018-08-17,2018,8,August,Shivam,"Uttar Pradesh",Lucknow,Clothing,Trousers,341,-85,6
+B-25753,2018-08-17,2018,8,August,Shivam,"Uttar Pradesh",Lucknow,Clothing,T-shirt,107,31,5
+B-25753,2018-08-17,2018,8,August,Shivam,"Uttar Pradesh",Lucknow,Clothing,T-shirt,154,22,7
+B-25753,2018-08-17,2018,8,August,Shivam,"Uttar Pradesh",Lucknow,Electronics,Accessories,620,82,6
+B-25753,2018-08-17,2018,8,August,Shivam,"Uttar Pradesh",Lucknow,Clothing,Stole,77,-43,8
+B-25754,2018-08-18,2018,8,August,Akshay,Bihar,Patna,Clothing,Kurti,72,-46,7
+B-25754,2018-08-18,2018,8,August,Akshay,Bihar,Patna,Clothing,Leggings,41,-14,5
+B-25754,2018-08-18,2018,8,August,Akshay,Bihar,Patna,Clothing,Saree,30,-23,2
+B-25754,2018-08-18,2018,8,August,Akshay,Bihar,Patna,Clothing,Stole,93,-65,4
+B-25754,2018-08-18,2018,8,August,Akshay,Bihar,Patna,Clothing,Skirt,19,0,3
+B-25754,2018-08-18,2018,8,August,Akshay,Bihar,Patna,Clothing,Skirt,9,-1,3
+B-25754,2018-08-18,2018,8,August,Akshay,Bihar,Patna,Clothing,Saree,319,-312,5
+B-25754,2018-08-18,2018,8,August,Akshay,Bihar,Patna,Electronics,Printers,262,-215,2
+B-25755,2018-08-19,2018,8,August,Shourya,Kerala,Thiruvananthapuram,Clothing,Saree,37,-53,3
+B-25755,2018-08-19,2018,8,August,Shourya,Kerala,Thiruvananthapuram,Furniture,Bookcases,257,-3,2
+B-25755,2018-08-19,2018,8,August,Shourya,Kerala,Thiruvananthapuram,Clothing,Stole,80,-19,5
+B-25755,2018-08-19,2018,8,August,Shourya,Kerala,Thiruvananthapuram,Clothing,Saree,321,-315,5
+B-25755,2018-08-19,2018,8,August,Shourya,Kerala,Thiruvananthapuram,Clothing,Stole,47,-3,2
+B-25755,2018-08-19,2018,8,August,Shourya,Kerala,Thiruvananthapuram,Furniture,Bookcases,593,213,4
+B-25755,2018-08-19,2018,8,August,Shourya,Kerala,Thiruvananthapuram,Furniture,Chairs,134,-34,2
+B-25755,2018-08-19,2018,8,August,Shourya,Kerala,Thiruvananthapuram,Clothing,Trousers,1709,564,3
+B-25755,2018-08-19,2018,8,August,Shourya,Kerala,Thiruvananthapuram,Clothing,Saree,27,4,2
+B-25756,2018-08-20,2018,8,August,Mohan,Maharashtra,Mumbai,Electronics,Phones,465,-33,4
+B-25756,2018-08-20,2018,8,August,Mohan,Maharashtra,Mumbai,Electronics,Printers,643,-45,2
+B-25756,2018-08-20,2018,8,August,Mohan,Maharashtra,Mumbai,Furniture,Bookcases,204,-276,3
+B-25756,2018-08-20,2018,8,August,Mohan,Maharashtra,Mumbai,Furniture,Bookcases,729,-492,5
+B-25756,2018-08-20,2018,8,August,Mohan,Maharashtra,Mumbai,Clothing,Leggings,29,-24,4
+B-25757,2018-08-21,2018,8,August,Mohit,"Madhya Pradesh",Indore,Clothing,Skirt,17,-13,4
+B-25757,2018-08-21,2018,8,August,Mohit,"Madhya Pradesh",Indore,Clothing,T-shirt,34,-11,5
+B-25757,2018-08-21,2018,8,August,Mohit,"Madhya Pradesh",Indore,Furniture,Furnishings,98,9,2
+B-25757,2018-08-21,2018,8,August,Mohit,"Madhya Pradesh",Indore,Clothing,Trousers,3151,-35,7
+B-25757,2018-08-21,2018,8,August,Mohit,"Madhya Pradesh",Indore,Clothing,Stole,53,15,2
+B-25757,2018-08-21,2018,8,August,Mohit,"Madhya Pradesh",Indore,Clothing,Stole,165,30,3
+B-25757,2018-08-21,2018,8,August,Mohit,"Madhya Pradesh",Indore,Clothing,Stole,211,19,8
+B-25757,2018-08-21,2018,8,August,Mohit,"Madhya Pradesh",Indore,Clothing,Hankerchief,106,15,7
+B-25757,2018-08-21,2018,8,August,Mohit,"Madhya Pradesh",Indore,Clothing,Hankerchief,14,5,1
+B-25757,2018-08-21,2018,8,August,Mohit,"Madhya Pradesh",Indore,Clothing,Hankerchief,17,7,3
+B-25757,2018-08-21,2018,8,August,Mohit,"Madhya Pradesh",Indore,Clothing,Skirt,46,14,5
+B-25758,2018-08-22,2018,8,August,Shubham,"Himachal Pradesh",Simla,Clothing,Stole,8,-2,1
+B-25759,2018-08-23,2018,8,August,Soumya,Sikkim,Gangtok,Clothing,Hankerchief,20,-9,6
+B-25760,2018-08-24,2018,8,August,Pooja,Goa,Goa,Electronics,Printers,322,-193,5
+B-25761,2018-08-25,2018,8,August,Surabhi,Maharashtra,Mumbai,Furniture,Bookcases,2188,1050,5
+B-25761,2018-08-25,2018,8,August,Surabhi,Maharashtra,Mumbai,Electronics,"Electronic Games",328,-15,3
+B-25761,2018-08-25,2018,8,August,Surabhi,Maharashtra,Mumbai,Electronics,Phones,418,70,7
+B-25761,2018-08-25,2018,8,August,Surabhi,Maharashtra,Mumbai,Clothing,Saree,40,0,3
+B-25761,2018-08-25,2018,8,August,Surabhi,Maharashtra,Mumbai,Clothing,Saree,102,-90,1
+B-25761,2018-08-25,2018,8,August,Surabhi,Maharashtra,Mumbai,Electronics,"Electronic Games",263,-31,9
+B-25762,2018-08-26,2018,8,August,Anudeep,"Madhya Pradesh",Indore,Electronics,"Electronic Games",1316,-527,7
+B-25762,2018-08-26,2018,8,August,Anudeep,"Madhya Pradesh",Indore,Clothing,Skirt,27,4,3
+B-25762,2018-08-26,2018,8,August,Anudeep,"Madhya Pradesh",Indore,Clothing,Saree,98,-5,2
+B-25763,2018-08-27,2018,8,August,Noshiba,Gujarat,Ahmedabad,Furniture,Chairs,58,-52,3
+B-25764,2018-08-28,2018,8,August,Sanjova,Maharashtra,Pune,Clothing,T-shirt,119,43,5
+B-25764,2018-08-28,2018,8,August,Sanjova,Maharashtra,Pune,Electronics,Phones,765,-153,2
+B-25764,2018-08-28,2018,8,August,Sanjova,Maharashtra,Pune,Clothing,Kurti,26,0,2
+B-25764,2018-08-28,2018,8,August,Sanjova,Maharashtra,Pune,Clothing,Saree,24,-24,2
+B-25765,2018-08-29,2018,8,August,Meghana,"Madhya Pradesh",Bhopal,Clothing,Stole,139,14,3
+B-25766,2018-08-30,2018,8,August,Surabhi,Rajasthan,Jaipur,Clothing,Saree,220,-19,2
+B-25767,2018-08-31,2018,8,August,Ashmeet,"West Bengal",Kolkata,Electronics,"Electronic Games",299,-28,3
+B-25767,2018-08-31,2018,8,August,Ashmeet,"West Bengal",Kolkata,Clothing,Kurti,9,-9,2
+B-25767,2018-08-31,2018,8,August,Ashmeet,"West Bengal",Kolkata,Electronics,Accessories,74,-59,2
+B-25767,2018-08-31,2018,8,August,Ashmeet,"West Bengal",Kolkata,Clothing,Saree,29,-3,3
+B-25767,2018-08-31,2018,8,August,Ashmeet,"West Bengal",Kolkata,Clothing,Saree,48,-22,2
+B-25768,2018-09-01,2018,9,September,Shreyoshe,Karnataka,Bangalore,Clothing,Trousers,1582,-443,6
+B-25769,2018-09-02,2018,9,September,Surbhi,Maharashtra,Mumbai,Clothing,Saree,355,-4,2
+B-25770,2018-09-02,2018,9,September,Sakshi,"Madhya Pradesh",Indore,Furniture,Bookcases,375,180,3
+B-25770,2018-09-02,2018,9,September,Sakshi,"Madhya Pradesh",Indore,Furniture,Bookcases,299,113,2
+B-25770,2018-09-02,2018,9,September,Sakshi,"Madhya Pradesh",Indore,Furniture,Chairs,287,-280,12
+B-25770,2018-09-02,2018,9,September,Sakshi,"Madhya Pradesh",Indore,Furniture,Furnishings,110,35,1
+B-25771,2018-09-02,2018,9,September,Vaibhavi,"Uttar Pradesh",Lucknow,Clothing,Hankerchief,148,59,3
+B-25772,2018-09-02,2018,9,September,Sanjana,Bihar,Patna,Electronics,Printers,1183,106,4
+B-25773,2018-09-06,2018,9,September,Shreya,Kerala,Thiruvananthapuram,Furniture,Chairs,248,-70,3
+B-25773,2018-09-06,2018,9,September,Shreya,Kerala,Thiruvananthapuram,Clothing,Saree,85,-9,4
+B-25773,2018-09-06,2018,9,September,Shreya,Kerala,Thiruvananthapuram,Clothing,Saree,24,-14,2
+B-25773,2018-09-06,2018,9,September,Shreya,Kerala,Thiruvananthapuram,Electronics,"Electronic Games",209,-21,2
+B-25773,2018-09-06,2018,9,September,Shreya,Kerala,Thiruvananthapuram,Furniture,Chairs,224,-143,3
+B-25774,2018-09-07,2018,9,September,Snehal,Punjab,Chandigarh,Furniture,Furnishings,38,-6,2
+B-25775,2018-09-08,2018,9,September,Duhita,Haryana,Chandigarh,Clothing,Stole,50,-17,2
+B-25776,2018-09-09,2018,9,September,Mousam,Maharashtra,Mumbai,Clothing,Kurti,47,-20,2
+B-25777,2018-09-10,2018,9,September,Aditi,"Madhya Pradesh",Indore,Electronics,Accessories,61,-25,4
+B-25777,2018-09-10,2018,9,September,Aditi,"Madhya Pradesh",Indore,Clothing,Kurti,69,-67,4
+B-25777,2018-09-10,2018,9,September,Aditi,"Madhya Pradesh",Indore,Clothing,T-shirt,59,-46,7
+B-25777,2018-09-10,2018,9,September,Aditi,"Madhya Pradesh",Indore,Clothing,Kurti,117,17,6
+B-25777,2018-09-10,2018,9,September,Aditi,"Madhya Pradesh",Indore,Electronics,Printers,1076,-38,4
+B-25778,2018-09-11,2018,9,September,Surabhi,Maharashtra,Mumbai,Electronics,Printers,1506,-266,6
+B-25778,2018-09-11,2018,9,September,Surabhi,Maharashtra,Mumbai,Clothing,Saree,109,-6,6
+B-25778,2018-09-11,2018,9,September,Surabhi,Maharashtra,Mumbai,Clothing,Saree,933,166,5
+B-25778,2018-09-11,2018,9,September,Surabhi,Maharashtra,Mumbai,Electronics,"Electronic Games",724,-447,4
+B-25779,2018-09-12,2018,9,September,Savi,"Madhya Pradesh",Indore,Furniture,Tables,1361,-980,3
+B-25780,2018-09-13,2018,9,September,Teena,"Andhra Pradesh",Hyderabad,Electronics,Phones,137,-41,3
+B-25781,2018-09-14,2018,9,September,Rutuja,Gujarat,Ahmedabad,Clothing,Hankerchief,60,-49,8
+B-25781,2018-09-14,2018,9,September,Rutuja,Gujarat,Ahmedabad,Clothing,T-shirt,30,-25,2
+B-25781,2018-09-14,2018,9,September,Rutuja,Gujarat,Ahmedabad,Clothing,Trousers,767,-353,5
+B-25781,2018-09-14,2018,9,September,Rutuja,Gujarat,Ahmedabad,Clothing,Stole,45,-28,2
+B-25781,2018-09-14,2018,9,September,Rutuja,Gujarat,Ahmedabad,Clothing,Kurti,25,-1,4
+B-25781,2018-09-14,2018,9,September,Rutuja,Gujarat,Ahmedabad,Electronics,Printers,584,-444,7
+B-25782,2018-09-15,2018,9,September,Aayushi,Maharashtra,Mumbai,Furniture,Chairs,335,-22,7
+B-25783,2018-09-15,2018,9,September,Shivangi,"Madhya Pradesh",Indore,Clothing,Stole,25,-11,1
+B-25783,2018-09-15,2018,9,September,Shivangi,"Madhya Pradesh",Indore,Clothing,Hankerchief,30,-6,2
+B-25783,2018-09-15,2018,9,September,Shivangi,"Madhya Pradesh",Indore,Clothing,Leggings,33,-10,6
+B-25783,2018-09-15,2018,9,September,Shivangi,"Madhya Pradesh",Indore,Clothing,Shirt,21,-17,3
+B-25783,2018-09-15,2018,9,September,Shivangi,"Madhya Pradesh",Indore,Clothing,Hankerchief,26,2,2
+B-25784,2018-09-15,2018,9,September,Rohit,Rajasthan,Jaipur,Clothing,Hankerchief,15,4,1
+B-25785,2018-09-15,2018,9,September,Ayush,"West Bengal",Kolkata,Clothing,Saree,595,292,3
+B-25785,2018-09-15,2018,9,September,Ayush,"West Bengal",Kolkata,Clothing,T-shirt,45,0,2
+B-25785,2018-09-15,2018,9,September,Ayush,"West Bengal",Kolkata,Clothing,Saree,192,-146,3
+B-25785,2018-09-15,2018,9,September,Ayush,"West Bengal",Kolkata,Clothing,Saree,26,-25,3
+B-25786,2018-09-19,2018,9,September,Abhishek,Karnataka,Bangalore,Furniture,Bookcases,1854,433,5
+B-25786,2018-09-19,2018,9,September,Abhishek,Karnataka,Bangalore,Furniture,Tables,623,-192,3
+B-25786,2018-09-19,2018,9,September,Abhishek,Karnataka,Bangalore,Clothing,Stole,44,-34,3
+B-25786,2018-09-19,2018,9,September,Abhishek,Karnataka,Bangalore,Clothing,Skirt,17,-11,3
+B-25787,2018-09-20,2018,9,September,Asish,"Jammu and Kashmir",Kashmir,Clothing,Saree,556,-209,7
+B-25787,2018-09-20,2018,9,September,Asish,"Jammu and Kashmir",Kashmir,Clothing,Shirt,40,-12,3
+B-25787,2018-09-20,2018,9,September,Asish,"Jammu and Kashmir",Kashmir,Electronics,Accessories,229,-41,8
+B-25787,2018-09-20,2018,9,September,Asish,"Jammu and Kashmir",Kashmir,Furniture,Furnishings,140,-58,4
+B-25788,2018-09-21,2018,9,September,Dinesh,"Tamil Nadu",Chennai,Clothing,Stole,12,3,1
+B-25789,2018-09-22,2018,9,September,Akshay,"Uttar Pradesh",Lucknow,Clothing,Kurti,30,0,1
+B-25789,2018-09-22,2018,9,September,Akshay,"Uttar Pradesh",Lucknow,Furniture,Bookcases,313,-13,5
+B-25789,2018-09-22,2018,9,September,Akshay,"Uttar Pradesh",Lucknow,Furniture,Furnishings,67,-86,9
+B-25790,2018-09-23,2018,9,September,Sajal,Bihar,Patna,Electronics,"Electronic Games",42,-3,1
+B-25791,2018-09-24,2018,9,September,Avish,Kerala,Thiruvananthapuram,Clothing,Saree,253,-63,2
+B-25791,2018-09-24,2018,9,September,Avish,Kerala,Thiruvananthapuram,Clothing,Saree,565,66,7
+B-25791,2018-09-24,2018,9,September,Avish,Kerala,Thiruvananthapuram,Clothing,Saree,175,77,3
+B-25792,2018-09-24,2018,9,September,Abhishek,Maharashtra,Mumbai,Clothing,Stole,74,-25,3
+B-25793,2018-09-24,2018,9,September,Siddharth,"Madhya Pradesh",Indore,Clothing,Hankerchief,40,-33,5
+B-25793,2018-09-24,2018,9,September,Siddharth,"Madhya Pradesh",Indore,Clothing,Kurti,63,-24,6
+B-25793,2018-09-24,2018,9,September,Siddharth,"Madhya Pradesh",Indore,Clothing,Hankerchief,60,-12,4
+B-25793,2018-09-24,2018,9,September,Siddharth,"Madhya Pradesh",Indore,Clothing,Saree,257,-252,4
+B-25793,2018-09-24,2018,9,September,Siddharth,"Madhya Pradesh",Indore,Clothing,Skirt,24,-1,4
+B-25793,2018-09-24,2018,9,September,Siddharth,"Madhya Pradesh",Indore,Clothing,Hankerchief,18,1,3
+B-25793,2018-09-24,2018,9,September,Siddharth,"Madhya Pradesh",Indore,Clothing,Saree,1402,109,11
+B-25794,2018-09-24,2018,9,September,Aditya,"Himachal Pradesh",Simla,Electronics,Accessories,176,37,6
+B-25795,2018-09-24,2018,9,September,Sukant,Sikkim,Gangtok,Electronics,Phones,276,-21,2
+B-25796,2018-09-24,2018,9,September,Sukrith,Maharashtra,Mumbai,Clothing,Saree,37,-6,1
+B-25796,2018-09-24,2018,9,September,Sukrith,Maharashtra,Mumbai,Electronics,Accessories,28,1,1
+B-25796,2018-09-24,2018,9,September,Sukrith,Maharashtra,Mumbai,Furniture,Chairs,239,-162,5
+B-25796,2018-09-24,2018,9,September,Sukrith,Maharashtra,Mumbai,Clothing,Stole,78,-64,7
+B-25796,2018-09-24,2018,9,September,Sukrith,Maharashtra,Mumbai,Clothing,Saree,632,-316,6
+B-25796,2018-09-24,2018,9,September,Sukrith,Maharashtra,Mumbai,Clothing,Trousers,559,-19,2
+B-25796,2018-09-24,2018,9,September,Sukrith,Maharashtra,Mumbai,Clothing,Saree,148,0,3
+B-25797,2018-09-30,2018,9,September,Sauptik,"Madhya Pradesh",Indore,Electronics,Accessories,976,293,4
+B-25797,2018-09-30,2018,9,September,Sauptik,"Madhya Pradesh",Indore,Furniture,Bookcases,148,-101,2
+B-25797,2018-09-30,2018,9,September,Sauptik,"Madhya Pradesh",Indore,Furniture,Chairs,413,-314,9
+B-25797,2018-09-30,2018,9,September,Sauptik,"Madhya Pradesh",Indore,Clothing,Saree,89,-4,5
+B-25797,2018-09-30,2018,9,September,Sauptik,"Madhya Pradesh",Indore,Furniture,Tables,1630,-802,5
+B-25797,2018-09-30,2018,9,September,Sauptik,"Madhya Pradesh",Indore,Clothing,Hankerchief,31,1,2
+B-25798,2018-10-01,2018,10,October,Shishu,"Andhra Pradesh",Hyderabad,Clothing,Saree,379,63,2
+B-25798,2018-10-01,2018,10,October,Shishu,"Andhra Pradesh",Hyderabad,Electronics,Printers,448,148,2
+B-25798,2018-10-01,2018,10,October,Shishu,"Andhra Pradesh",Hyderabad,Furniture,Bookcases,2830,-1981,13
+B-25798,2018-10-01,2018,10,October,Shishu,"Andhra Pradesh",Hyderabad,Clothing,Stole,47,-3,2
+B-25798,2018-10-01,2018,10,October,Shishu,"Andhra Pradesh",Hyderabad,Clothing,Stole,38,-13,3
+B-25798,2018-10-01,2018,10,October,Shishu,"Andhra Pradesh",Hyderabad,Clothing,Hankerchief,61,-50,4
+B-25799,2018-10-01,2018,10,October,Divyansh,Gujarat,Ahmedabad,Clothing,Saree,205,-119,3
+B-25799,2018-10-01,2018,10,October,Divyansh,Gujarat,Ahmedabad,Clothing,Saree,47,-27,4
+B-25799,2018-10-01,2018,10,October,Divyansh,Gujarat,Ahmedabad,Furniture,Chairs,45,-15,2
+B-25799,2018-10-01,2018,10,October,Divyansh,Gujarat,Ahmedabad,Clothing,Stole,70,-64,5
+B-25800,2018-10-01,2018,10,October,Ishit,Maharashtra,Pune,Electronics,Accessories,122,-66,9
+B-25800,2018-10-01,2018,10,October,Ishit,Maharashtra,Pune,Clothing,Leggings,21,-6,3
+B-25800,2018-10-01,2018,10,October,Ishit,Maharashtra,Pune,Clothing,Hankerchief,45,12,7
+B-25801,2018-10-01,2018,10,October,Aryan,"Madhya Pradesh",Bhopal,Clothing,Saree,64,6,4
+B-25801,2018-10-01,2018,10,October,Aryan,"Madhya Pradesh",Bhopal,Clothing,Stole,49,-31,2
+B-25801,2018-10-01,2018,10,October,Aryan,"Madhya Pradesh",Bhopal,Clothing,Leggings,21,-10,4
+B-25801,2018-10-01,2018,10,October,Aryan,"Madhya Pradesh",Bhopal,Clothing,T-shirt,15,-2,1
+B-25802,2018-10-05,2018,10,October,Yash,Maharashtra,Mumbai,Clothing,Saree,27,-7,5
+B-25802,2018-10-05,2018,10,October,Yash,Maharashtra,Mumbai,Electronics,Accessories,633,-633,11
+B-25802,2018-10-05,2018,10,October,Yash,Maharashtra,Mumbai,Clothing,Skirt,13,-9,2
+B-25802,2018-10-05,2018,10,October,Yash,Maharashtra,Mumbai,Clothing,Shirt,23,-3,1
+B-25802,2018-10-05,2018,10,October,Yash,Maharashtra,Mumbai,Clothing,Stole,95,5,2
+B-25803,2018-10-05,2018,10,October,Shivanshu,"Madhya Pradesh",Indore,Clothing,Trousers,106,12,3
+B-25803,2018-10-05,2018,10,October,Shivanshu,"Madhya Pradesh",Indore,Electronics,"Electronic Games",269,91,1
+B-25803,2018-10-05,2018,10,October,Shivanshu,"Madhya Pradesh",Indore,Clothing,Trousers,536,91,1
+B-25803,2018-10-05,2018,10,October,Shivanshu,"Madhya Pradesh",Indore,Clothing,Shirt,137,5,5
+B-25803,2018-10-05,2018,10,October,Shivanshu,"Madhya Pradesh",Indore,Electronics,Printers,757,371,2
+B-25803,2018-10-05,2018,10,October,Shivanshu,"Madhya Pradesh",Indore,Furniture,Chairs,511,194,3
+B-25803,2018-10-05,2018,10,October,Shivanshu,"Madhya Pradesh",Indore,Clothing,Stole,185,48,4
+B-25803,2018-10-05,2018,10,October,Shivanshu,"Madhya Pradesh",Indore,Clothing,Saree,765,8,6
+B-25804,2018-10-05,2018,10,October,Sudheer,Karnataka,Bangalore,Clothing,T-shirt,156,36,5
+B-25804,2018-10-05,2018,10,October,Sudheer,Karnataka,Bangalore,Electronics,Printers,321,26,3
+B-25805,2018-10-05,2018,10,October,Ankit,Maharashtra,Mumbai,Furniture,Chairs,112,15,2
+B-25806,2018-10-06,2018,10,October,Dhanraj,"Madhya Pradesh",Indore,Furniture,Tables,632,-114,4
+B-25807,2018-10-07,2018,10,October,Vipul,"Uttar Pradesh",Lucknow,Clothing,Stole,16,6,1
+B-25808,2018-10-08,2018,10,October,Apsingekar,Bihar,Patna,Clothing,Leggings,63,17,6
+B-25808,2018-10-08,2018,10,October,Apsingekar,Bihar,Patna,Electronics,"Electronic Games",146,-63,3
+B-25808,2018-10-08,2018,10,October,Apsingekar,Bihar,Patna,Clothing,Stole,59,21,2
+B-25808,2018-10-08,2018,10,October,Apsingekar,Bihar,Patna,Clothing,Hankerchief,210,50,4
+B-25809,2018-10-09,2018,10,October,Suman,Kerala,Thiruvananthapuram,Clothing,Hankerchief,154,54,3
+B-25809,2018-10-09,2018,10,October,Suman,Kerala,Thiruvananthapuram,Clothing,Hankerchief,53,24,1
+B-25810,2018-10-10,2018,10,October,Nripraj,Punjab,Chandigarh,Clothing,Hankerchief,26,10,4
+B-25810,2018-10-10,2018,10,October,Nripraj,Punjab,Chandigarh,Clothing,Saree,1120,199,6
+B-25810,2018-10-10,2018,10,October,Nripraj,Punjab,Chandigarh,Clothing,Shirt,45,6,3
+B-25810,2018-10-10,2018,10,October,Nripraj,Punjab,Chandigarh,Electronics,Accessories,307,74,3
+B-25810,2018-10-10,2018,10,October,Nripraj,Punjab,Chandigarh,Clothing,Stole,92,42,2
+B-25810,2018-10-10,2018,10,October,Nripraj,Punjab,Chandigarh,Clothing,Hankerchief,29,8,5
+B-25811,2018-10-10,2018,10,October,Utsav,Maharashtra,Mumbai,Clothing,Hankerchief,126,52,4
+B-25812,2018-10-10,2018,10,October,Kshitij,"Madhya Pradesh",Indore,Clothing,Hankerchief,259,47,5
+B-25813,2018-10-10,2018,10,October,Hrisheekesh,Maharashtra,Mumbai,Furniture,Chairs,911,202,7
+B-25814,2018-10-10,2018,10,October,Swapnil,"Madhya Pradesh",Indore,Clothing,T-shirt,118,35,7
+B-25814,2018-10-10,2018,10,October,Swapnil,"Madhya Pradesh",Indore,Clothing,Saree,462,169,4
+B-25815,2018-10-10,2018,10,October,Harsh,Nagaland,Kohima,Clothing,Stole,35,14,2
+B-25816,2018-10-12,2018,10,October,Mane,"Andhra Pradesh",Hyderabad,Clothing,Stole,391,113,8
+B-25817,2018-10-13,2018,10,October,Praneet,Maharashtra,Mumbai,Electronics,Printers,743,89,5
+B-25818,2018-10-14,2018,10,October,Sandeep,"Madhya Pradesh",Indore,Clothing,Hankerchief,75,28,9
+B-25818,2018-10-14,2018,10,October,Sandeep,"Madhya Pradesh",Indore,Clothing,Kurti,36,0,4
+B-25818,2018-10-14,2018,10,October,Sandeep,"Madhya Pradesh",Indore,Clothing,Leggings,32,11,2
+B-25818,2018-10-14,2018,10,October,Sandeep,"Madhya Pradesh",Indore,Furniture,Furnishings,94,20,2
+B-25818,2018-10-14,2018,10,October,Sandeep,"Madhya Pradesh",Indore,Clothing,Hankerchief,28,14,4
+B-25819,2018-10-15,2018,10,October,Ankur,"Madhya Pradesh",Bhopal,Electronics,"Electronic Games",417,49,3
+B-25820,2018-10-16,2018,10,October,Dheeraj,Rajasthan,Jaipur,Furniture,Chairs,119,1,1
+B-25821,2018-10-16,2018,10,October,Ajay,"West Bengal",Kolkata,Clothing,Stole,60,21,4
+B-25821,2018-10-16,2018,10,October,Ajay,"West Bengal",Kolkata,Clothing,Hankerchief,17,0,1
+B-25821,2018-10-16,2018,10,October,Ajay,"West Bengal",Kolkata,Electronics,Accessories,125,0,3
+B-25822,2018-10-18,2018,10,October,Tejas,Karnataka,Bangalore,Clothing,Saree,34,13,2
+B-25823,2018-10-18,2018,10,October,Rohan,Maharashtra,Mumbai,Electronics,"Electronic Games",2103,322,8
+B-25823,2018-10-18,2018,10,October,Rohan,Maharashtra,Mumbai,Furniture,Furnishings,104,2,2
+B-25823,2018-10-18,2018,10,October,Rohan,Maharashtra,Mumbai,Electronics,Accessories,59,6,1
+B-25823,2018-10-18,2018,10,October,Rohan,Maharashtra,Mumbai,Furniture,Furnishings,103,50,2
+B-25824,2018-10-20,2018,10,October,Shyam,"Madhya Pradesh",Indore,Furniture,Furnishings,101,38,2
+B-25825,2018-10-21,2018,10,October,Kartik,"Madhya Pradesh",Indore,Electronics,Phones,911,355,5
+B-25825,2018-10-21,2018,10,October,Kartik,"Madhya Pradesh",Indore,Clothing,Stole,115,25,6
+B-25825,2018-10-21,2018,10,October,Kartik,"Madhya Pradesh",Indore,Clothing,Saree,140,6,5
+B-25826,2018-10-22,2018,10,October,Tanushree,Maharashtra,Mumbai,Electronics,Printers,637,261,2
+B-25827,2018-10-23,2018,10,October,Sheetal,"Madhya Pradesh",Indore,Furniture,Chairs,156,21,3
+B-25828,2018-10-24,2018,10,October,Nikita,Punjab,Chandigarh,Clothing,Saree,537,107,3
+B-25828,2018-10-24,2018,10,October,Nikita,Punjab,Chandigarh,Clothing,Leggings,15,2,1
+B-25828,2018-10-24,2018,10,October,Nikita,Punjab,Chandigarh,Clothing,Saree,128,-3,3
+B-25828,2018-10-24,2018,10,October,Nikita,Punjab,Chandigarh,Clothing,Saree,222,35,5
+B-25829,2018-10-25,2018,10,October,Apoorva,Haryana,Chandigarh,Clothing,Hankerchief,345,38,7
+B-25830,2018-10-26,2018,10,October,Aastha,"Himachal Pradesh",Simla,Clothing,Hankerchief,41,11,6
+B-25830,2018-10-26,2018,10,October,Aastha,"Himachal Pradesh",Simla,Clothing,Saree,54,1,2
+B-25830,2018-10-26,2018,10,October,Aastha,"Himachal Pradesh",Simla,Clothing,Skirt,71,0,8
+B-25830,2018-10-26,2018,10,October,Aastha,"Himachal Pradesh",Simla,Electronics,Accessories,93,15,2
+B-25830,2018-10-26,2018,10,October,Aastha,"Himachal Pradesh",Simla,Electronics,Phones,1063,64,7
+B-25830,2018-10-26,2018,10,October,Aastha,"Himachal Pradesh",Simla,Electronics,Phones,1954,782,3
+B-25831,2018-10-27,2018,10,October,Mahima,Sikkim,Gangtok,Clothing,Saree,693,254,6
+B-25832,2018-10-28,2018,10,October,Harshita,Maharashtra,Mumbai,Furniture,Bookcases,504,116,3
+B-25833,2018-10-29,2018,10,October,Krishna,"Madhya Pradesh",Indore,Clothing,Hankerchief,64,27,5
+B-25833,2018-10-29,2018,10,October,Krishna,"Madhya Pradesh",Indore,Clothing,Hankerchief,36,4,9
+B-25833,2018-10-29,2018,10,October,Krishna,"Madhya Pradesh",Indore,Clothing,Stole,45,16,3
+B-25834,2018-10-29,2018,10,October,Ananya,"Andhra Pradesh",Hyderabad,Clothing,Stole,16,5,1
+B-25835,2018-10-29,2018,10,October,Moumita,Gujarat,Ahmedabad,Clothing,Leggings,52,11,5
+B-25835,2018-10-29,2018,10,October,Moumita,Gujarat,Ahmedabad,Clothing,Leggings,27,2,2
+B-25835,2018-10-29,2018,10,October,Moumita,Gujarat,Ahmedabad,Clothing,Stole,155,26,3
+B-25836,2018-10-29,2018,10,October,Arti,Maharashtra,Pune,Electronics,Printers,1298,65,9
+B-25837,2018-10-29,2018,10,October,Palak,Maharashtra,Mumbai,Clothing,Stole,263,50,5
+B-25838,2018-10-29,2018,10,October,Sanjana,"Madhya Pradesh",Indore,Clothing,Hankerchief,70,26,5
+B-25838,2018-10-29,2018,10,October,Sanjana,"Madhya Pradesh",Indore,Clothing,Hankerchief,81,19,7
+B-25838,2018-10-29,2018,10,October,Sanjana,"Madhya Pradesh",Indore,Electronics,Printers,955,305,3
+B-25838,2018-10-29,2018,10,October,Sanjana,"Madhya Pradesh",Indore,Clothing,Stole,161,40,3
+B-25839,2018-10-30,2018,10,October,Pranjali,"West Bengal",Kolkata,Clothing,Saree,1250,486,7
+B-25840,2018-10-31,2018,10,October,Sneha,Karnataka,Bangalore,Furniture,Bookcases,246,61,2
+B-25840,2018-10-31,2018,10,October,Sneha,Karnataka,Bangalore,Furniture,Bookcases,298,74,2
+B-25840,2018-10-31,2018,10,October,Sneha,Karnataka,Bangalore,Clothing,Saree,262,64,6
+B-25841,2018-11-01,2018,11,November,Ashvini,Maharashtra,Mumbai,Clothing,Skirt,22,11,2
+B-25842,2018-11-02,2018,11,November,Sheetal,"Madhya Pradesh",Indore,Electronics,Printers,1543,370,8
+B-25843,2018-11-03,2018,11,November,Mrunal,Maharashtra,Mumbai,Clothing,Skirt,50,7,6
+B-25843,2018-11-03,2018,11,November,Mrunal,Maharashtra,Mumbai,Electronics,Accessories,214,30,3
+B-25843,2018-11-03,2018,11,November,Mrunal,Maharashtra,Mumbai,Clothing,Hankerchief,255,74,5
+B-25843,2018-11-03,2018,11,November,Mrunal,Maharashtra,Mumbai,Clothing,Hankerchief,18,6,3
+B-25843,2018-11-03,2018,11,November,Mrunal,Maharashtra,Mumbai,Clothing,Stole,45,0,2
+B-25844,2018-11-03,2018,11,November,Swati,"Madhya Pradesh",Indore,Clothing,Saree,86,8,2
+B-25845,2018-11-03,2018,11,November,Snel,Kerala,Thiruvananthapuram,Electronics,Phones,274,-7,4
+B-25845,2018-11-03,2018,11,November,Snel,Kerala,Thiruvananthapuram,Clothing,Kurti,82,33,4
+B-25845,2018-11-03,2018,11,November,Snel,Kerala,Thiruvananthapuram,Electronics,Printers,757,371,2
+B-25845,2018-11-03,2018,11,November,Snel,Kerala,Thiruvananthapuram,Clothing,Stole,132,54,5
+B-25846,2018-11-03,2018,11,November,Soodesh,Punjab,Chandigarh,Clothing,Leggings,94,7,7
+B-25847,2018-11-03,2018,11,November,Aniket,Haryana,Chandigarh,Electronics,Printers,643,225,2
+B-25847,2018-11-03,2018,11,November,Aniket,Haryana,Chandigarh,Furniture,Furnishings,264,71,10
+B-25848,2018-11-03,2018,11,November,Rohan,"Himachal Pradesh",Simla,Furniture,Furnishings,147,21,3
+B-25848,2018-11-03,2018,11,November,Rohan,"Himachal Pradesh",Simla,Clothing,Hankerchief,16,8,2
+B-25848,2018-11-03,2018,11,November,Rohan,"Himachal Pradesh",Simla,Electronics,"Electronic Games",648,50,6
+B-25849,2018-11-04,2018,11,November,K,Sikkim,Gangtok,Electronics,Phones,336,123,3
+B-25850,2018-11-05,2018,11,November,Abhishek,Goa,Goa,Clothing,T-shirt,45,1,3
+B-25850,2018-11-05,2018,11,November,Abhishek,Goa,Goa,Clothing,Hankerchief,93,-1,2
+B-25850,2018-11-05,2018,11,November,Abhishek,Goa,Goa,Clothing,Leggings,52,18,5
+B-25850,2018-11-05,2018,11,November,Abhishek,Goa,Goa,Clothing,Stole,148,24,3
+B-25850,2018-11-05,2018,11,November,Abhishek,Goa,Goa,Clothing,Hankerchief,24,1,4
+B-25850,2018-11-05,2018,11,November,Abhishek,Goa,Goa,Electronics,Accessories,513,215,2
+B-25850,2018-11-05,2018,11,November,Abhishek,Goa,Goa,Clothing,Trousers,117,36,2
+B-25850,2018-11-05,2018,11,November,Abhishek,Goa,Goa,Electronics,Phones,916,192,11
+B-25850,2018-11-05,2018,11,November,Abhishek,Goa,Goa,Clothing,Saree,485,199,4
+B-25851,2018-11-06,2018,11,November,Kushal,Nagaland,Kohima,Clothing,Hankerchief,10,2,2
+B-25851,2018-11-06,2018,11,November,Kushal,Nagaland,Kohima,Electronics,Printers,300,42,2
+B-25851,2018-11-06,2018,11,November,Kushal,Nagaland,Kohima,Clothing,T-shirt,57,27,2
+B-25851,2018-11-06,2018,11,November,Kushal,Nagaland,Kohima,Clothing,Saree,103,46,2
+B-25851,2018-11-06,2018,11,November,Kushal,Nagaland,Kohima,Furniture,Bookcases,336,71,3
+B-25851,2018-11-06,2018,11,November,Kushal,Nagaland,Kohima,Clothing,Hankerchief,53,24,6
+B-25851,2018-11-06,2018,11,November,Kushal,Nagaland,Kohima,Clothing,T-shirt,90,29,5
+B-25851,2018-11-06,2018,11,November,Kushal,Nagaland,Kohima,Clothing,Saree,62,1,3
+B-25851,2018-11-06,2018,11,November,Kushal,Nagaland,Kohima,Clothing,Kurti,135,54,5
+B-25851,2018-11-06,2018,11,November,Kushal,Nagaland,Kohima,Clothing,T-shirt,237,47,9
+B-25852,2018-11-07,2018,11,November,Soumyabrata,"Andhra Pradesh",Hyderabad,Electronics,Printers,320,144,1
+B-25852,2018-11-07,2018,11,November,Soumyabrata,"Andhra Pradesh",Hyderabad,Clothing,Hankerchief,24,1,2
+B-25852,2018-11-07,2018,11,November,Soumyabrata,"Andhra Pradesh",Hyderabad,Clothing,Hankerchief,45,12,4
+B-25852,2018-11-07,2018,11,November,Soumyabrata,"Andhra Pradesh",Hyderabad,Clothing,Stole,97,17,2
+B-25852,2018-11-07,2018,11,November,Soumyabrata,"Andhra Pradesh",Hyderabad,Clothing,Stole,50,16,1
+B-25852,2018-11-07,2018,11,November,Soumyabrata,"Andhra Pradesh",Hyderabad,Furniture,Tables,869,67,4
+B-25852,2018-11-07,2018,11,November,Soumyabrata,"Andhra Pradesh",Hyderabad,Clothing,Kurti,105,33,5
+B-25853,2018-11-08,2018,11,November,Gaurav,Gujarat,Ahmedabad,Clothing,Skirt,39,16,6
+B-25853,2018-11-08,2018,11,November,Gaurav,Gujarat,Ahmedabad,Clothing,Hankerchief,30,14,3
+B-25853,2018-11-08,2018,11,November,Gaurav,Gujarat,Ahmedabad,Clothing,Hankerchief,26,11,2
+B-25853,2018-11-08,2018,11,November,Gaurav,Gujarat,Ahmedabad,Clothing,Saree,19,6,2
+B-25853,2018-11-08,2018,11,November,Gaurav,Gujarat,Ahmedabad,Electronics,Printers,579,139,3
+B-25853,2018-11-08,2018,11,November,Gaurav,Gujarat,Ahmedabad,Furniture,Chairs,2093,721,5
+B-25853,2018-11-08,2018,11,November,Gaurav,Gujarat,Ahmedabad,Furniture,Furnishings,95,11,4
+B-25853,2018-11-08,2018,11,November,Gaurav,Gujarat,Ahmedabad,Clothing,Saree,128,4,3
+B-25853,2018-11-08,2018,11,November,Gaurav,Gujarat,Ahmedabad,Clothing,Stole,199,48,4
+B-25854,2018-11-08,2018,11,November,Shubham,Maharashtra,Pune,Clothing,Stole,149,48,6
+B-25854,2018-11-08,2018,11,November,Shubham,Maharashtra,Pune,Clothing,Hankerchief,436,131,9
+B-25854,2018-11-08,2018,11,November,Shubham,Maharashtra,Pune,Clothing,Hankerchief,76,19,3
+B-25854,2018-11-08,2018,11,November,Shubham,Maharashtra,Pune,Clothing,Stole,88,16,4
+B-25854,2018-11-08,2018,11,November,Shubham,Maharashtra,Pune,Furniture,Furnishings,342,154,7
+B-25854,2018-11-08,2018,11,November,Shubham,Maharashtra,Pune,Clothing,Hankerchief,40,16,3
+B-25854,2018-11-08,2018,11,November,Shubham,Maharashtra,Pune,Clothing,Saree,53,-2,3
+B-25854,2018-11-08,2018,11,November,Shubham,Maharashtra,Pune,Clothing,Saree,381,144,2
+B-25855,2018-11-08,2018,11,November,Abhijeet,"Madhya Pradesh",Bhopal,Electronics,Printers,829,19,4
+B-25855,2018-11-08,2018,11,November,Abhijeet,"Madhya Pradesh",Bhopal,Electronics,"Electronic Games",442,31,2
+B-25855,2018-11-08,2018,11,November,Abhijeet,"Madhya Pradesh",Bhopal,Clothing,Hankerchief,90,17,3
+B-25855,2018-11-08,2018,11,November,Abhijeet,"Madhya Pradesh",Bhopal,Clothing,Hankerchief,98,12,2
+B-25855,2018-11-08,2018,11,November,Abhijeet,"Madhya Pradesh",Bhopal,Clothing,Hankerchief,61,30,2
+B-25855,2018-11-08,2018,11,November,Abhijeet,"Madhya Pradesh",Bhopal,Clothing,Saree,1027,441,8
+B-25855,2018-11-08,2018,11,November,Abhijeet,"Madhya Pradesh",Bhopal,Electronics,Printers,1319,567,5
+B-25855,2018-11-08,2018,11,November,Abhijeet,"Madhya Pradesh",Bhopal,Furniture,Bookcases,197,73,1
+B-25855,2018-11-08,2018,11,November,Abhijeet,"Madhya Pradesh",Bhopal,Furniture,Furnishings,550,242,5
+B-25856,2018-11-10,2018,11,November,Abhijeet,Maharashtra,Mumbai,Clothing,Stole,74,29,3
+B-25856,2018-11-10,2018,11,November,Abhijeet,Maharashtra,Mumbai,Clothing,Skirt,10,2,2
+B-25856,2018-11-10,2018,11,November,Abhijeet,Maharashtra,Mumbai,Clothing,Saree,689,90,5
+B-25856,2018-11-10,2018,11,November,Abhijeet,Maharashtra,Mumbai,Clothing,Saree,257,3,2
+B-25856,2018-11-10,2018,11,November,Abhijeet,Maharashtra,Mumbai,Clothing,Saree,48,6,1
+B-25857,2018-11-10,2018,11,November,Anand,"Madhya Pradesh",Indore,Electronics,Accessories,324,39,8
+B-25857,2018-11-10,2018,11,November,Anand,"Madhya Pradesh",Indore,Furniture,Bookcases,598,166,4
+B-25857,2018-11-10,2018,11,November,Anand,"Madhya Pradesh",Indore,Furniture,Furnishings,227,59,2
+B-25858,2018-11-13,2018,11,November,Swapnil,Maharashtra,Mumbai,Clothing,Hankerchief,22,8,3
+B-25858,2018-11-13,2018,11,November,Swapnil,Maharashtra,Mumbai,Clothing,Skirt,29,11,4
+B-25858,2018-11-13,2018,11,November,Swapnil,Maharashtra,Mumbai,Clothing,Skirt,27,5,2
+B-25858,2018-11-13,2018,11,November,Swapnil,Maharashtra,Mumbai,Clothing,Shirt,82,13,2
+B-25858,2018-11-13,2018,11,November,Swapnil,Maharashtra,Mumbai,Electronics,Accessories,294,109,7
+B-25858,2018-11-13,2018,11,November,Swapnil,Maharashtra,Mumbai,Clothing,Saree,16,0,1
+B-25858,2018-11-13,2018,11,November,Swapnil,Maharashtra,Mumbai,Clothing,Saree,245,30,2
+B-25858,2018-11-13,2018,11,November,Swapnil,Maharashtra,Mumbai,Furniture,Bookcases,223,27,2
+B-25858,2018-11-13,2018,11,November,Swapnil,Maharashtra,Mumbai,Electronics,"Electronic Games",2457,665,11
+B-25859,2018-11-14,2018,11,November,Chikku,"Madhya Pradesh",Indore,Furniture,Bookcases,724,253,2
+B-25860,2018-11-15,2018,11,November,Akshay,"Tamil Nadu",Chennai,Clothing,Kurti,112,24,3
+B-25861,2018-11-15,2018,11,November,Aayush,"Uttar Pradesh",Lucknow,Clothing,Saree,128,4,3
+B-25861,2018-11-15,2018,11,November,Aayush,"Uttar Pradesh",Lucknow,Clothing,Stole,50,3,2
+B-25861,2018-11-15,2018,11,November,Aayush,"Uttar Pradesh",Lucknow,Clothing,Hankerchief,62,6,5
+B-25861,2018-11-15,2018,11,November,Aayush,"Uttar Pradesh",Lucknow,Clothing,Hankerchief,44,14,3
+B-25861,2018-11-15,2018,11,November,Aayush,"Uttar Pradesh",Lucknow,Clothing,Hankerchief,56,18,2
+B-25861,2018-11-15,2018,11,November,Aayush,"Uttar Pradesh",Lucknow,Electronics,"Electronic Games",216,-83,3
+B-25862,2018-11-15,2018,11,November,Amol,Bihar,Patna,Furniture,Bookcases,2061,701,5
+B-25862,2018-11-15,2018,11,November,Amol,Bihar,Patna,Clothing,Stole,121,41,4
+B-25862,2018-11-15,2018,11,November,Amol,Bihar,Patna,Clothing,Stole,80,3,3
+B-25863,2018-11-15,2018,11,November,Manibalan,Kerala,Thiruvananthapuram,Clothing,Stole,189,87,7
+B-25864,2018-11-15,2018,11,November,Aromal,Maharashtra,Mumbai,Clothing,Stole,100,6,4
+B-25864,2018-11-15,2018,11,November,Aromal,Maharashtra,Mumbai,Clothing,Hankerchief,17,5,1
+B-25864,2018-11-15,2018,11,November,Aromal,Maharashtra,Mumbai,Clothing,Leggings,22,8,2
+B-25864,2018-11-15,2018,11,November,Aromal,Maharashtra,Mumbai,Clothing,Hankerchief,27,9,2
+B-25865,2018-11-15,2018,11,November,Arun,"Madhya Pradesh",Indore,Clothing,Saree,85,-1,3
+B-25866,2018-11-16,2018,11,November,Komal,"Himachal Pradesh",Simla,Clothing,Stole,51,14,2
+B-25867,2018-11-17,2018,11,November,Ankit,Sikkim,Gangtok,Clothing,Stole,31,14,3
+B-25867,2018-11-17,2018,11,November,Ankit,Sikkim,Gangtok,Clothing,Kurti,240,12,6
+B-25867,2018-11-17,2018,11,November,Ankit,Sikkim,Gangtok,Clothing,Shirt,163,26,4
+B-25868,2018-11-18,2018,11,November,Vikash,Goa,Goa,Electronics,Accessories,170,73,2
+B-25868,2018-11-18,2018,11,November,Vikash,Goa,Goa,Electronics,Phones,62,-1,1
+B-25868,2018-11-18,2018,11,November,Vikash,Goa,Goa,Furniture,Tables,1118,206,2
+B-25869,2018-11-19,2018,11,November,Parakh,Nagaland,Kohima,Clothing,Saree,86,9,3
+B-25870,2018-11-20,2018,11,November,Pranav,"Andhra Pradesh",Hyderabad,Clothing,Kurti,10,4,1
+B-25870,2018-11-20,2018,11,November,Pranav,"Andhra Pradesh",Hyderabad,Clothing,Saree,845,84,7
+B-25870,2018-11-20,2018,11,November,Pranav,"Andhra Pradesh",Hyderabad,Furniture,Furnishings,57,7,3
+B-25870,2018-11-20,2018,11,November,Pranav,"Andhra Pradesh",Hyderabad,Clothing,Hankerchief,473,113,9
+B-25871,2018-11-21,2018,11,November,Gunjal,Gujarat,Surat,Clothing,Hankerchief,118,25,4
+B-25872,2018-11-22,2018,11,November,Saurabh,Maharashtra,Mumbai,Clothing,Shirt,57,27,2
+B-25873,2018-11-23,2018,11,November,Divyeta,"Madhya Pradesh",Indore,Clothing,Stole,66,12,3
+B-25873,2018-11-23,2018,11,November,Divyeta,"Madhya Pradesh",Indore,Electronics,"Electronic Games",367,73,3
+B-25873,2018-11-23,2018,11,November,Divyeta,"Madhya Pradesh",Indore,Clothing,Hankerchief,7,1,1
+B-25873,2018-11-23,2018,11,November,Divyeta,"Madhya Pradesh",Indore,Electronics,Phones,1275,357,2
+B-25873,2018-11-23,2018,11,November,Divyeta,"Madhya Pradesh",Indore,Clothing,Kurti,42,12,2
+B-25874,2018-11-24,2018,11,November,Megha,Rajasthan,Udaipur,Clothing,T-shirt,124,54,5
+B-25875,2018-11-24,2018,11,November,Divyeshkumar,"Uttar Pradesh",Allahabad,Clothing,Saree,248,8,2
+B-25876,2018-11-24,2018,11,November,Bhosale,Punjab,Amritsar,Clothing,Trousers,282,14,4
+B-25877,2018-11-24,2018,11,November,Dashyam,Gujarat,Surat,Clothing,Trousers,1137,568,2
+B-25877,2018-11-24,2018,11,November,Dashyam,Gujarat,Surat,Furniture,Chairs,269,33,5
+B-25877,2018-11-24,2018,11,November,Dashyam,Gujarat,Surat,Clothing,Skirt,24,8,2
+B-25878,2018-11-24,2018,11,November,Mrinal,Maharashtra,Mumbai,Furniture,Furnishings,165,46,3
+B-25878,2018-11-24,2018,11,November,Mrinal,Maharashtra,Mumbai,Clothing,Leggings,46,0,4
+B-25878,2018-11-24,2018,11,November,Mrinal,Maharashtra,Mumbai,Clothing,T-shirt,84,41,3
+B-25878,2018-11-24,2018,11,November,Mrinal,Maharashtra,Mumbai,Clothing,Stole,140,15,5
+B-25878,2018-11-24,2018,11,November,Mrinal,Maharashtra,Mumbai,Furniture,Bookcases,741,267,5
+B-25878,2018-11-24,2018,11,November,Mrinal,Maharashtra,Mumbai,Furniture,Chairs,719,303,6
+B-25879,2018-11-24,2018,11,November,Siddharth,"Madhya Pradesh",Indore,Clothing,Kurti,57,28,2
+B-25880,2018-11-24,2018,11,November,Apoorv,Rajasthan,Udaipur,Clothing,Stole,108,37,2
+B-25881,2018-11-25,2018,11,November,Pooja,"Uttar Pradesh",Allahabad,Clothing,Hankerchief,37,3,3
+B-25881,2018-11-25,2018,11,November,Pooja,"Uttar Pradesh",Allahabad,Clothing,Leggings,26,9,2
+B-25881,2018-11-25,2018,11,November,Pooja,"Uttar Pradesh",Allahabad,Electronics,"Electronic Games",1351,111,6
+B-25881,2018-11-25,2018,11,November,Pooja,"Uttar Pradesh",Allahabad,Clothing,Trousers,2244,247,4
+B-25881,2018-11-25,2018,11,November,Pooja,"Uttar Pradesh",Allahabad,Clothing,Leggings,36,7,3
+B-25881,2018-11-25,2018,11,November,Pooja,"Uttar Pradesh",Allahabad,Furniture,Chairs,2115,23,5
+B-25882,2018-11-26,2018,11,November,Masurkar,Punjab,Amritsar,Clothing,Stole,121,19,4
+B-25883,2018-11-27,2018,11,November,Saptadeep,Gujarat,Surat,Clothing,Hankerchief,146,42,5
+B-25883,2018-11-27,2018,11,November,Saptadeep,Gujarat,Surat,Clothing,Leggings,105,26,8
+B-25883,2018-11-27,2018,11,November,Saptadeep,Gujarat,Surat,Furniture,Furnishings,127,29,3
+B-25883,2018-11-27,2018,11,November,Saptadeep,Gujarat,Surat,Clothing,Hankerchief,16,-15,4
+B-25883,2018-11-27,2018,11,November,Saptadeep,Gujarat,Surat,Clothing,Leggings,10,-2,2
+B-25884,2018-11-28,2018,11,November,Sumeet,Maharashtra,Mumbai,Clothing,Hankerchief,24,2,4
+B-25885,2018-11-28,2018,11,November,Shatayu,"Madhya Pradesh",Indore,Clothing,Shirt,94,27,2
+B-25885,2018-11-28,2018,11,November,Shatayu,"Madhya Pradesh",Indore,Furniture,Bookcases,394,146,2
+B-25885,2018-11-28,2018,11,November,Shatayu,"Madhya Pradesh",Indore,Furniture,Chairs,734,248,2
+B-25885,2018-11-28,2018,11,November,Shatayu,"Madhya Pradesh",Indore,Clothing,Stole,349,0,7
+B-25886,2018-11-28,2018,11,November,Brijesh,Rajasthan,Udaipur,Clothing,Stole,89,17,2
+B-25886,2018-11-28,2018,11,November,Brijesh,Rajasthan,Udaipur,Electronics,Phones,502,84,4
+B-25886,2018-11-28,2018,11,November,Brijesh,Rajasthan,Udaipur,Clothing,T-shirt,63,1,4
+B-25886,2018-11-28,2018,11,November,Brijesh,Rajasthan,Udaipur,Clothing,Shirt,107,37,3
+B-25887,2018-12-01,2018,12,December,Vedant,"Uttar Pradesh",Allahabad,Clothing,Shirt,83,6,6
+B-25887,2018-12-01,2018,12,December,Vedant,"Uttar Pradesh",Allahabad,Electronics,Printers,2125,234,6
+B-25888,2018-12-02,2018,12,December,Rohan,Punjab,Amritsar,Clothing,Hankerchief,18,2,3
+B-25888,2018-12-02,2018,12,December,Rohan,Punjab,Amritsar,Electronics,Phones,223,4,3
+B-25888,2018-12-02,2018,12,December,Rohan,Punjab,Amritsar,Electronics,"Electronic Games",646,213,3
+B-25889,2018-12-03,2018,12,December,Abhishek,Gujarat,Surat,Clothing,Kurti,31,10,1
+B-25889,2018-12-03,2018,12,December,Abhishek,Gujarat,Surat,Clothing,Kurti,119,43,7
+B-25889,2018-12-03,2018,12,December,Abhishek,Gujarat,Surat,Clothing,T-shirt,114,11,4
+B-25890,2018-12-04,2018,12,December,Divyansha,Maharashtra,Mumbai,Clothing,Saree,465,207,9
+B-25891,2018-12-04,2018,12,December,Shivani,"Madhya Pradesh",Indore,Clothing,Hankerchief,25,2,2
+B-25891,2018-12-04,2018,12,December,Shivani,"Madhya Pradesh",Indore,Clothing,Hankerchief,97,36,7
+B-25891,2018-12-04,2018,12,December,Shivani,"Madhya Pradesh",Indore,Clothing,Stole,121,41,4
+B-25892,2018-12-04,2018,12,December,Aditi,Rajasthan,Udaipur,Clothing,Shirt,139,30,3
+B-25893,2018-12-04,2018,12,December,Aashna,"Uttar Pradesh",Allahabad,Clothing,Stole,355,114,7
+B-25893,2018-12-04,2018,12,December,Aashna,"Uttar Pradesh",Allahabad,Clothing,Kurti,61,11,3
+B-25893,2018-12-04,2018,12,December,Aashna,"Uttar Pradesh",Allahabad,Clothing,Saree,149,15,3
+B-25893,2018-12-04,2018,12,December,Aashna,"Uttar Pradesh",Allahabad,Electronics,Accessories,688,103,6
+B-25893,2018-12-04,2018,12,December,Aashna,"Uttar Pradesh",Allahabad,Electronics,Printers,372,59,3
+B-25893,2018-12-04,2018,12,December,Aashna,"Uttar Pradesh",Allahabad,Clothing,Shirt,223,62,7
+B-25893,2018-12-04,2018,12,December,Aashna,"Uttar Pradesh",Allahabad,Clothing,Stole,83,12,3
+B-25894,2018-12-04,2018,12,December,Monu,Punjab,Amritsar,Furniture,Bookcases,1246,62,3
+B-25895,2018-12-04,2018,12,December,Sathya,Gujarat,Surat,Furniture,Bookcases,388,93,2
+B-25896,2018-12-05,2018,12,December,Aman,Maharashtra,Mumbai,Clothing,Skirt,31,11,3
+B-25896,2018-12-05,2018,12,December,Aman,Maharashtra,Mumbai,Clothing,Kurti,42,7,2
+B-25896,2018-12-05,2018,12,December,Aman,Maharashtra,Mumbai,Clothing,T-shirt,190,68,8
+B-25896,2018-12-05,2018,12,December,Aman,Maharashtra,Mumbai,Clothing,Hankerchief,103,36,2
+B-25896,2018-12-05,2018,12,December,Aman,Maharashtra,Mumbai,Clothing,Kurti,287,66,6
+B-25896,2018-12-05,2018,12,December,Aman,Maharashtra,Mumbai,Clothing,Skirt,23,4,2
+B-25896,2018-12-05,2018,12,December,Aman,Maharashtra,Mumbai,Furniture,Furnishings,79,-2,2
+B-25897,2018-12-06,2018,12,December,Rohan,"Madhya Pradesh",Indore,Clothing,Stole,43,5,3
+B-25897,2018-12-06,2018,12,December,Rohan,"Madhya Pradesh",Indore,Clothing,Hankerchief,33,10,3
+B-25897,2018-12-06,2018,12,December,Rohan,"Madhya Pradesh",Indore,Clothing,Hankerchief,24,11,5
+B-25897,2018-12-06,2018,12,December,Rohan,"Madhya Pradesh",Indore,Electronics,"Electronic Games",734,213,6
+B-25898,2018-12-07,2018,12,December,Abhishek,Rajasthan,Udaipur,Clothing,Leggings,33,13,3
+B-25898,2018-12-07,2018,12,December,Abhishek,Rajasthan,Udaipur,Clothing,Saree,499,33,4
+B-25898,2018-12-07,2018,12,December,Abhishek,Rajasthan,Udaipur,Clothing,Stole,147,73,3
+B-25898,2018-12-07,2018,12,December,Abhishek,Rajasthan,Udaipur,Clothing,T-shirt,53,5,3
+B-25898,2018-12-07,2018,12,December,Abhishek,Rajasthan,Udaipur,Electronics,"Electronic Games",171,2,2
+B-25898,2018-12-07,2018,12,December,Abhishek,Rajasthan,Udaipur,Furniture,Tables,915,-99,3
+B-25898,2018-12-07,2018,12,December,Abhishek,Rajasthan,Udaipur,Clothing,Shirt,191,93,4
+B-25898,2018-12-07,2018,12,December,Abhishek,Rajasthan,Udaipur,Furniture,Tables,857,274,2
+B-25899,2018-12-08,2018,12,December,Aishwarya,"Uttar Pradesh",Allahabad,Clothing,Leggings,22,9,2
+B-25899,2018-12-08,2018,12,December,Aishwarya,"Uttar Pradesh",Allahabad,Clothing,Skirt,28,6,4
+B-25899,2018-12-08,2018,12,December,Aishwarya,"Uttar Pradesh",Allahabad,Clothing,Saree,43,17,1
+B-25899,2018-12-08,2018,12,December,Aishwarya,"Uttar Pradesh",Allahabad,Furniture,Chairs,846,9,2
+B-25900,2018-12-09,2018,12,December,Anand,Punjab,Amritsar,Clothing,Leggings,15,2,1
+B-25900,2018-12-09,2018,12,December,Anand,Punjab,Amritsar,Clothing,T-shirt,140,68,5
+B-25900,2018-12-09,2018,12,December,Anand,Punjab,Amritsar,Electronics,Phones,210,62,2
+B-25901,2018-12-10,2018,12,December,Suraj,Gujarat,Surat,Clothing,Hankerchief,158,38,3
+B-25901,2018-12-10,2018,12,December,Suraj,Gujarat,Surat,Clothing,T-shirt,90,27,2
+B-25901,2018-12-10,2018,12,December,Suraj,Gujarat,Surat,Furniture,Furnishings,159,2,3
+B-25901,2018-12-10,2018,12,December,Suraj,Gujarat,Surat,Clothing,Hankerchief,61,28,2
+B-25902,2018-12-10,2018,12,December,Ishpreet,Maharashtra,Mumbai,Clothing,Saree,79,6,7
+B-25902,2018-12-10,2018,12,December,Ishpreet,Maharashtra,Mumbai,Furniture,Bookcases,268,6,2
+B-25902,2018-12-10,2018,12,December,Ishpreet,Maharashtra,Mumbai,Electronics,Accessories,802,120,7
+B-25902,2018-12-10,2018,12,December,Ishpreet,Maharashtra,Mumbai,Clothing,Trousers,1700,85,3
+B-25902,2018-12-10,2018,12,December,Ishpreet,Maharashtra,Mumbai,Electronics,Accessories,154,26,4
+B-25903,2018-12-10,2018,12,December,Amlan,"Madhya Pradesh",Indore,Electronics,Accessories,455,77,8
+B-25903,2018-12-10,2018,12,December,Amlan,"Madhya Pradesh",Indore,Clothing,Hankerchief,19,8,2
+B-25903,2018-12-10,2018,12,December,Amlan,"Madhya Pradesh",Indore,Clothing,Leggings,25,11,3
+B-25903,2018-12-10,2018,12,December,Amlan,"Madhya Pradesh",Indore,Clothing,Hankerchief,37,17,3
+B-25903,2018-12-10,2018,12,December,Amlan,"Madhya Pradesh",Indore,Furniture,Furnishings,60,-10,2
+B-25903,2018-12-10,2018,12,December,Amlan,"Madhya Pradesh",Indore,Clothing,Hankerchief,204,94,4
+B-25903,2018-12-10,2018,12,December,Amlan,"Madhya Pradesh",Indore,Clothing,Shirt,74,33,2
+B-25903,2018-12-10,2018,12,December,Amlan,"Madhya Pradesh",Indore,Electronics,Phones,336,57,2
+B-25904,2018-12-10,2018,12,December,Swapnil,Delhi,Delhi,Furniture,Bookcases,871,131,2
+B-25904,2018-12-10,2018,12,December,Swapnil,Delhi,Delhi,Furniture,Chairs,83,12,2
+B-25905,2018-12-11,2018,12,December,Bhargav,"Madhya Pradesh",Delhi,Clothing,Stole,152,50,6
+B-25906,2018-12-11,2018,12,December,Abhijit,Delhi,Delhi,Clothing,Stole,78,27,3
+B-25907,2018-12-11,2018,12,December,Jaydeep,"Madhya Pradesh",Bhopal,Clothing,Hankerchief,30,11,5
+B-25908,2018-12-12,2018,12,December,Pradeep,Delhi,Delhi,Clothing,Kurti,179,25,5
+B-25909,2018-12-13,2018,12,December,Sujay,"Madhya Pradesh",Delhi,Clothing,Saree,168,56,3
+B-25909,2018-12-13,2018,12,December,Sujay,"Madhya Pradesh",Delhi,Electronics,Accessories,108,22,3
+B-25909,2018-12-13,2018,12,December,Sujay,"Madhya Pradesh",Delhi,Electronics,Phones,1622,248,3
+B-25909,2018-12-13,2018,12,December,Sujay,"Madhya Pradesh",Delhi,Electronics,Phones,323,122,5
+B-25909,2018-12-13,2018,12,December,Sujay,"Madhya Pradesh",Delhi,Clothing,Skirt,12,2,2
+B-25910,2018-12-14,2018,12,December,Jay,Delhi,Delhi,Clothing,Shirt,125,15,5
+B-25910,2018-12-14,2018,12,December,Jay,Delhi,Delhi,Clothing,Trousers,685,7,7
+B-25910,2018-12-14,2018,12,December,Jay,Delhi,Delhi,Electronics,"Electronic Games",850,289,5
+B-25910,2018-12-14,2018,12,December,Jay,Delhi,Delhi,Furniture,Tables,1622,-624,5
+B-25910,2018-12-14,2018,12,December,Jay,Delhi,Delhi,Clothing,Hankerchief,259,47,5
+B-25910,2018-12-14,2018,12,December,Jay,Delhi,Delhi,Clothing,Shirt,33,1,2
+B-25911,2018-12-15,2018,12,December,Phalguni,"Madhya Pradesh",Bhopal,Clothing,Kurti,40,15,1
+B-25912,2018-12-16,2018,12,December,Preksha,Delhi,Delhi,Clothing,T-shirt,102,11,6
+B-25913,2018-12-17,2018,12,December,Geetanjali,"Madhya Pradesh",Delhi,Clothing,Stole,103,21,7
+B-25914,2018-12-18,2018,12,December,Kajal,Delhi,Delhi,Furniture,Chairs,460,143,3
+B-25914,2018-12-18,2018,12,December,Kajal,Delhi,Delhi,Clothing,Stole,125,22,3
+B-25915,2018-12-19,2018,12,December,Sukruta,Punjab,Amritsar,Electronics,"Electronic Games",277,3,1
+B-25916,2018-12-20,2018,12,December,Utkarsh,Gujarat,Surat,Clothing,Skirt,80,26,9
+B-25917,2018-12-21,2018,12,December,Sanjay,Maharashtra,Mumbai,Clothing,T-shirt,100,12,2
+B-25918,2018-12-22,2018,12,December,Karandeep,"Madhya Pradesh",Indore,Furniture,Furnishings,244,122,5
+B-25919,2018-12-23,2018,12,December,Neha,Rajasthan,Udaipur,Clothing,T-shirt,28,4,1
+B-25919,2018-12-23,2018,12,December,Neha,Rajasthan,Udaipur,Clothing,Stole,110,12,7
+B-25919,2018-12-23,2018,12,December,Neha,Rajasthan,Udaipur,Electronics,Printers,636,204,2
+B-25919,2018-12-23,2018,12,December,Neha,Rajasthan,Udaipur,Electronics,"Electronic Games",1599,37,6
+B-25919,2018-12-23,2018,12,December,Neha,Rajasthan,Udaipur,Electronics,Phones,977,244,7
+B-25920,2018-12-24,2018,12,December,Jayanti,"Uttar Pradesh",Allahabad,Clothing,T-shirt,100,7,2
+B-25921,2018-12-25,2018,12,December,Sandra,Punjab,Amritsar,Clothing,T-shirt,170,19,5
+B-25921,2018-12-25,2018,12,December,Sandra,Punjab,Amritsar,Electronics,Accessories,84,-42,2
+B-25921,2018-12-25,2018,12,December,Sandra,Punjab,Amritsar,Electronics,Accessories,71,-44,5
+B-25922,2018-12-26,2018,12,December,Akshata,Gujarat,Surat,Clothing,Stole,52,18,2
+B-25923,2018-12-27,2018,12,December,Vishakha,Maharashtra,Mumbai,Electronics,Accessories,226,58,3
+B-25923,2018-12-27,2018,12,December,Vishakha,Maharashtra,Mumbai,Electronics,Printers,484,28,3
+B-25923,2018-12-27,2018,12,December,Vishakha,Maharashtra,Mumbai,Clothing,Trousers,253,-11,1
+B-25923,2018-12-27,2018,12,December,Vishakha,Maharashtra,Mumbai,Electronics,Phones,3873,891,6
+B-25924,2018-12-28,2018,12,December,Prajakta,Karnataka,Bangalore,Furniture,Chairs,148,54,2
+B-25925,2018-12-29,2018,12,December,Shruti,Maharashtra,Mumbai,Clothing,Stole,27,12,1
+B-25925,2018-12-29,2018,12,December,Shruti,Maharashtra,Mumbai,Electronics,"Electronic Games",314,-41,3
+B-25925,2018-12-29,2018,12,December,Shruti,Maharashtra,Mumbai,Furniture,Chairs,1228,14,3
+B-25926,2018-12-30,2018,12,December,Dipali,"Madhya Pradesh",Indore,Clothing,Leggings,57,6,5
+B-25927,2018-12-31,2018,12,December,Shreya,"Uttar Pradesh",Lucknow,Electronics,"Electronic Games",200,7,4
+B-25928,2019-01-01,2019,1,January,Smriti,Bihar,Patna,Furniture,Furnishings,25,10,1
+B-25928,2019-01-01,2019,1,January,Smriti,Bihar,Patna,Electronics,Accessories,122,15,3
+B-25929,2019-01-02,2019,1,January,Girase,Kerala,Thiruvananthapuram,Furniture,Bookcases,1308,536,3
+B-25929,2019-01-02,2019,1,January,Girase,Kerala,Thiruvananthapuram,Furniture,Chairs,216,-135,3
+B-25929,2019-01-02,2019,1,January,Girase,Kerala,Thiruvananthapuram,Furniture,Chairs,154,-85,3
+B-25930,2019-01-03,2019,1,January,Monica,Punjab,Chandigarh,Clothing,T-shirt,40,13,3
+B-25930,2019-01-03,2019,1,January,Monica,Punjab,Chandigarh,Electronics,"Electronic Games",351,-94,5
+B-25930,2019-01-03,2019,1,January,Monica,Punjab,Chandigarh,Furniture,Bookcases,595,119,4
+B-25930,2019-01-03,2019,1,January,Monica,Punjab,Chandigarh,Clothing,Hankerchief,151,29,5
+B-25930,2019-01-03,2019,1,January,Monica,Punjab,Chandigarh,Clothing,Hankerchief,58,17,2
+B-25930,2019-01-03,2019,1,January,Monica,Punjab,Chandigarh,Clothing,T-shirt,202,89,9
+B-25931,2019-01-04,2019,1,January,Sidharth,Maharashtra,Mumbai,Furniture,Chairs,73,-36,3
+B-25932,2019-01-04,2019,1,January,Bhutekar,"Madhya Pradesh",Indore,Furniture,Furnishings,71,-14,4
+B-25933,2019-01-04,2019,1,January,Shikhar,Maharashtra,Mumbai,Clothing,Stole,81,-44,3
+B-25933,2019-01-04,2019,1,January,Shikhar,Maharashtra,Mumbai,Clothing,Saree,412,-412,6
+B-25933,2019-01-04,2019,1,January,Shikhar,Maharashtra,Mumbai,Clothing,Saree,207,-100,2
+B-25934,2019-01-04,2019,1,January,Rahul,"Madhya Pradesh",Indore,Clothing,Saree,105,33,6
+B-25935,2019-01-04,2019,1,January,Sudhir,Nagaland,Kohima,Furniture,Chairs,162,20,3
+B-25935,2019-01-04,2019,1,January,Sudhir,Nagaland,Kohima,Clothing,Hankerchief,150,32,3
+B-25935,2019-01-04,2019,1,January,Sudhir,Nagaland,Kohima,Furniture,Chairs,1657,460,4
+B-25936,2019-01-05,2019,1,January,Nikhil,Punjab,Chandigarh,Clothing,Saree,61,25,4
+B-25937,2019-01-05,2019,1,January,Ankit,Haryana,Chandigarh,Furniture,Bookcases,1101,352,3
+B-25938,2019-01-05,2019,1,January,Shikhar,"Himachal Pradesh",Simla,Furniture,Furnishings,61,1,2
+B-25938,2019-01-05,2019,1,January,Shikhar,"Himachal Pradesh",Simla,Clothing,Stole,59,25,3
+B-25939,2019-01-05,2019,1,January,Vineet,Sikkim,Gangtok,Electronics,Accessories,61,18,2
+B-25939,2019-01-05,2019,1,January,Vineet,Sikkim,Gangtok,Electronics,Accessories,136,41,3
+B-25939,2019-01-05,2019,1,January,Vineet,Sikkim,Gangtok,Electronics,"Electronic Games",469,33,4
+B-25940,2019-01-06,2019,1,January,Vivek,Goa,Goa,Clothing,Stole,55,4,2
+B-25940,2019-01-06,2019,1,January,Vivek,Goa,Goa,Clothing,Hankerchief,13,3,2
+B-25940,2019-01-06,2019,1,January,Vivek,Goa,Goa,Clothing,Leggings,46,0,4
+B-25941,2019-01-07,2019,1,January,Jaideep,Nagaland,Kohima,Clothing,Shirt,177,41,4
+B-25942,2019-01-08,2019,1,January,Ankur,"Andhra Pradesh",Hyderabad,Electronics,Printers,646,-23,2
+B-25943,2019-01-09,2019,1,January,Shardul,Gujarat,Ahmedabad,Clothing,Stole,48,20,4
+B-25943,2019-01-09,2019,1,January,Shardul,Gujarat,Ahmedabad,Clothing,Hankerchief,26,7,4
+B-25943,2019-01-09,2019,1,January,Shardul,Gujarat,Ahmedabad,Clothing,Saree,149,15,3
+B-25943,2019-01-09,2019,1,January,Shardul,Gujarat,Ahmedabad,Electronics,Accessories,1547,340,6
+B-25943,2019-01-09,2019,1,January,Shardul,Gujarat,Ahmedabad,Clothing,Hankerchief,137,38,5
+B-25944,2019-01-10,2019,1,January,Syed,Maharashtra,Pune,Clothing,Saree,169,38,3
+B-25945,2019-01-11,2019,1,January,Mhatre,"Madhya Pradesh",Indore,Furniture,Bookcases,245,10,2
+B-25945,2019-01-11,2019,1,January,Mhatre,"Madhya Pradesh",Indore,Clothing,Saree,60,3,3
+B-25945,2019-01-11,2019,1,January,Mhatre,"Madhya Pradesh",Indore,Clothing,Shirt,63,14,2
+B-25945,2019-01-11,2019,1,January,Mhatre,"Madhya Pradesh",Indore,Electronics,"Electronic Games",765,-36,3
+B-25946,2019-01-12,2019,1,January,Saurabh,"Andhra Pradesh",Hyderabad,Electronics,Phones,146,7,2
+B-25947,2019-01-13,2019,1,January,Chetan,Gujarat,Ahmedabad,Clothing,Hankerchief,290,35,6
+B-25947,2019-01-13,2019,1,January,Chetan,Gujarat,Ahmedabad,Electronics,Accessories,207,33,2
+B-25948,2019-01-13,2019,1,January,Mukund,Maharashtra,Pune,Furniture,Furnishings,152,23,3
+B-25949,2019-01-13,2019,1,January,Shantanu,Maharashtra,Mumbai,Clothing,Hankerchief,24,11,3
+B-25949,2019-01-13,2019,1,January,Shantanu,Maharashtra,Mumbai,Clothing,Trousers,140,57,2
+B-25949,2019-01-13,2019,1,January,Shantanu,Maharashtra,Mumbai,Clothing,Hankerchief,151,9,3
+B-25950,2019-01-13,2019,1,January,Shruti,"Madhya Pradesh",Indore,Clothing,Leggings,13,4,1
+B-25950,2019-01-13,2019,1,January,Shruti,"Madhya Pradesh",Indore,Clothing,Stole,54,27,2
+B-25950,2019-01-13,2019,1,January,Shruti,"Madhya Pradesh",Indore,Electronics,Printers,644,167,2
+B-25950,2019-01-13,2019,1,January,Shruti,"Madhya Pradesh",Indore,Clothing,Shirt,261,13,6
+B-25950,2019-01-13,2019,1,January,Shruti,"Madhya Pradesh",Indore,Electronics,Printers,1622,95,5
+B-25950,2019-01-13,2019,1,January,Shruti,"Madhya Pradesh",Indore,Furniture,Furnishings,190,19,9
+B-25950,2019-01-13,2019,1,January,Shruti,"Madhya Pradesh",Indore,Clothing,Hankerchief,158,-29,10
+B-25950,2019-01-13,2019,1,January,Shruti,"Madhya Pradesh",Indore,Clothing,Saree,136,-33,5
+B-25950,2019-01-13,2019,1,January,Shruti,"Madhya Pradesh",Indore,Clothing,Stole,133,5,5
+B-25951,2019-01-13,2019,1,January,Jesal,"West Bengal",Kolkata,Clothing,Stole,102,13,2
+B-25951,2019-01-13,2019,1,January,Jesal,"West Bengal",Kolkata,Electronics,"Electronic Games",50,14,1
+B-25951,2019-01-13,2019,1,January,Jesal,"West Bengal",Kolkata,Clothing,Hankerchief,111,11,9
+B-25951,2019-01-13,2019,1,January,Jesal,"West Bengal",Kolkata,Clothing,Stole,120,23,5
+B-25951,2019-01-13,2019,1,January,Jesal,"West Bengal",Kolkata,Electronics,Accessories,40,18,1
+B-25951,2019-01-13,2019,1,January,Jesal,"West Bengal",Kolkata,Clothing,Trousers,250,100,3
+B-25951,2019-01-13,2019,1,January,Jesal,"West Bengal",Kolkata,Clothing,Stole,89,29,2
+B-25951,2019-01-13,2019,1,January,Jesal,"West Bengal",Kolkata,Clothing,Kurti,30,5,2
+B-25951,2019-01-13,2019,1,January,Jesal,"West Bengal",Kolkata,Electronics,Phones,248,105,2
+B-25951,2019-01-13,2019,1,January,Jesal,"West Bengal",Kolkata,Furniture,Bookcases,742,198,2
+B-25952,2019-01-13,2019,1,January,Priyanka,"Madhya Pradesh",Indore,Clothing,Hankerchief,14,0,4
+B-25952,2019-01-13,2019,1,January,Priyanka,"Madhya Pradesh",Indore,Clothing,Skirt,87,32,9
+B-25952,2019-01-13,2019,1,January,Priyanka,"Madhya Pradesh",Indore,Electronics,"Electronic Games",935,114,4
+B-25952,2019-01-13,2019,1,January,Priyanka,"Madhya Pradesh",Indore,Furniture,Chairs,173,69,3
+B-25952,2019-01-13,2019,1,January,Priyanka,"Madhya Pradesh",Indore,Clothing,Trousers,352,18,5
+B-25952,2019-01-13,2019,1,January,Priyanka,"Madhya Pradesh",Indore,Clothing,Saree,147,48,3
+B-25952,2019-01-13,2019,1,January,Priyanka,"Madhya Pradesh",Indore,Clothing,Hankerchief,44,14,3
+B-25953,2019-01-14,2019,1,January,Krutika,"Andhra Pradesh",Hyderabad,Clothing,Hankerchief,22,-8,4
+B-25953,2019-01-14,2019,1,January,Krutika,"Andhra Pradesh",Hyderabad,Electronics,"Electronic Games",188,-193,2
+B-25953,2019-01-14,2019,1,January,Krutika,"Andhra Pradesh",Hyderabad,Clothing,Stole,81,41,3
+B-25953,2019-01-14,2019,1,January,Krutika,"Andhra Pradesh",Hyderabad,Clothing,Hankerchief,44,2,3
+B-25953,2019-01-14,2019,1,January,Krutika,"Andhra Pradesh",Hyderabad,Electronics,Accessories,116,22,1
+B-25953,2019-01-14,2019,1,January,Krutika,"Andhra Pradesh",Hyderabad,Clothing,T-shirt,67,20,4
+B-25953,2019-01-14,2019,1,January,Krutika,"Andhra Pradesh",Hyderabad,Electronics,Printers,744,119,6
+B-25953,2019-01-14,2019,1,January,Krutika,"Andhra Pradesh",Hyderabad,Furniture,Bookcases,1218,352,9
+B-25953,2019-01-14,2019,1,January,Krutika,"Andhra Pradesh",Hyderabad,Clothing,Stole,87,36,5
+B-25954,2019-01-14,2019,1,January,Trupti,Gujarat,Ahmedabad,Clothing,Saree,891,0,5
+B-25954,2019-01-14,2019,1,January,Trupti,Gujarat,Ahmedabad,Electronics,Phones,146,66,1
+B-25954,2019-01-14,2019,1,January,Trupti,Gujarat,Ahmedabad,Clothing,Stole,44,10,3
+B-25954,2019-01-14,2019,1,January,Trupti,Gujarat,Ahmedabad,Clothing,Leggings,27,0,2
+B-25954,2019-01-14,2019,1,January,Trupti,Gujarat,Ahmedabad,Clothing,Shirt,48,11,2
+B-25954,2019-01-14,2019,1,January,Trupti,Gujarat,Ahmedabad,Furniture,Furnishings,189,60,4
+B-25954,2019-01-14,2019,1,January,Trupti,Gujarat,Ahmedabad,Electronics,"Electronic Games",524,-25,2
+B-25954,2019-01-14,2019,1,January,Trupti,Gujarat,Ahmedabad,Electronics,"Electronic Games",148,9,1
+B-25955,2019-01-16,2019,1,January,Soumya,Maharashtra,Pune,Electronics,Accessories,1716,309,7
+B-25955,2019-01-16,2019,1,January,Soumya,Maharashtra,Pune,Clothing,Skirt,45,8,4
+B-25955,2019-01-16,2019,1,January,Soumya,Maharashtra,Pune,Clothing,Saree,39,2,2
+B-25955,2019-01-16,2019,1,January,Soumya,Maharashtra,Pune,Clothing,Stole,110,20,5
+B-25955,2019-01-16,2019,1,January,Soumya,Maharashtra,Pune,Clothing,T-shirt,54,14,3
+B-25955,2019-01-16,2019,1,January,Soumya,Maharashtra,Pune,Electronics,Printers,954,95,3
+B-25955,2019-01-16,2019,1,January,Soumya,Maharashtra,Pune,Furniture,Bookcases,2927,146,8
+B-25955,2019-01-16,2019,1,January,Soumya,Maharashtra,Pune,Clothing,T-shirt,294,62,9
+B-25955,2019-01-16,2019,1,January,Soumya,Maharashtra,Pune,Electronics,Phones,200,13,5
+B-25956,2019-01-17,2019,1,January,Shreya,Maharashtra,Mumbai,Clothing,Shirt,89,-37,4
+B-25956,2019-01-17,2019,1,January,Shreya,Maharashtra,Mumbai,Clothing,Hankerchief,59,10,2
+B-25956,2019-01-17,2019,1,January,Shreya,Maharashtra,Mumbai,Clothing,Hankerchief,33,10,3
+B-25956,2019-01-17,2019,1,January,Shreya,Maharashtra,Mumbai,Electronics,Phones,474,56,4
+B-25956,2019-01-17,2019,1,January,Shreya,Maharashtra,Mumbai,Electronics,Phones,140,28,2
+B-25957,2019-01-18,2019,1,January,Mahima,"Madhya Pradesh",Indore,Clothing,Stole,147,73,3
+B-25957,2019-01-18,2019,1,January,Mahima,"Madhya Pradesh",Indore,Clothing,Saree,16,2,1
+B-25957,2019-01-18,2019,1,January,Mahima,"Madhya Pradesh",Indore,Furniture,Bookcases,1157,-13,9
+B-25958,2019-01-18,2019,1,January,Aparajita,"West Bengal",Kolkata,Clothing,Hankerchief,105,25,2
+B-25958,2019-01-18,2019,1,January,Aparajita,"West Bengal",Kolkata,Clothing,Saree,360,32,3
+B-25959,2019-01-18,2019,1,January,Muskan,"Madhya Pradesh",Indore,Electronics,Phones,252,56,2
+B-25959,2019-01-18,2019,1,January,Muskan,"Madhya Pradesh",Indore,Furniture,Chairs,681,259,4
+B-25959,2019-01-18,2019,1,January,Muskan,"Madhya Pradesh",Indore,Clothing,Kurti,32,2,2
+B-25959,2019-01-18,2019,1,January,Muskan,"Madhya Pradesh",Indore,Clothing,Shirt,132,49,3
+B-25959,2019-01-18,2019,1,January,Muskan,"Madhya Pradesh",Indore,Electronics,Phones,637,212,8
+B-25959,2019-01-18,2019,1,January,Muskan,"Madhya Pradesh",Indore,Furniture,Chairs,429,17,3
+B-25959,2019-01-18,2019,1,January,Muskan,"Madhya Pradesh",Indore,Clothing,Hankerchief,82,24,6
+B-25959,2019-01-18,2019,1,January,Muskan,"Madhya Pradesh",Indore,Clothing,Hankerchief,23,8,2
+B-25960,2019-01-18,2019,1,January,Shreya,"Andhra Pradesh",Hyderabad,Furniture,Bookcases,171,-140,2
+B-25961,2019-01-18,2019,1,January,Surbhi,Gujarat,Ahmedabad,Clothing,Leggings,34,-12,5
+B-25961,2019-01-18,2019,1,January,Surbhi,Gujarat,Ahmedabad,Furniture,Bookcases,366,84,3
+B-25961,2019-01-18,2019,1,January,Surbhi,Gujarat,Ahmedabad,Clothing,Skirt,26,3,3
+B-25961,2019-01-18,2019,1,January,Surbhi,Gujarat,Ahmedabad,Electronics,Printers,446,53,3
+B-25961,2019-01-18,2019,1,January,Surbhi,Gujarat,Ahmedabad,Clothing,Shirt,48,16,3
+B-25961,2019-01-18,2019,1,January,Surbhi,Gujarat,Ahmedabad,Clothing,Skirt,34,10,3
+B-25962,2019-01-19,2019,1,January,Tejeswini,Maharashtra,Pune,Electronics,Printers,260,68,2
+B-25962,2019-01-19,2019,1,January,Tejeswini,Maharashtra,Pune,Electronics,"Electronic Games",312,62,1
+B-25962,2019-01-19,2019,1,January,Tejeswini,Maharashtra,Pune,Furniture,Bookcases,544,-152,3
+B-25963,2019-01-19,2019,1,January,Pratiksha,Maharashtra,Mumbai,Furniture,Furnishings,53,8,3
+B-25964,2019-01-20,2019,1,January,Oshin,"Madhya Pradesh",Indore,Clothing,Stole,199,0,4
+B-25964,2019-01-20,2019,1,January,Oshin,"Madhya Pradesh",Indore,Clothing,Saree,89,6,5
+B-25964,2019-01-20,2019,1,January,Oshin,"Madhya Pradesh",Indore,Electronics,"Electronic Games",1270,546,11
+B-25964,2019-01-20,2019,1,January,Oshin,"Madhya Pradesh",Indore,Furniture,Chairs,346,108,3
+B-25965,2019-01-21,2019,1,January,Saloni,"West Bengal",Kolkata,Clothing,Hankerchief,17,7,3
+B-25966,2019-01-21,2019,1,January,Soumya,Rajasthan,Udaipur,Electronics,"Electronic Games",510,234,6
+B-25967,2019-01-21,2019,1,January,Komal,"Uttar Pradesh",Allahabad,Clothing,Skirt,17,2,2
+B-25967,2019-01-21,2019,1,January,Komal,"Uttar Pradesh",Allahabad,Furniture,Furnishings,119,-24,4
+B-25967,2019-01-21,2019,1,January,Komal,"Uttar Pradesh",Allahabad,Clothing,Saree,229,59,9
+B-25968,2019-01-21,2019,1,January,Paromita,Punjab,Amritsar,Electronics,Accessories,811,154,7
+B-25969,2019-01-21,2019,1,January,Shreyshi,Gujarat,Surat,Electronics,Printers,720,43,2
+B-25969,2019-01-21,2019,1,January,Shreyshi,Gujarat,Surat,Furniture,Bookcases,2452,191,7
+B-25969,2019-01-21,2019,1,January,Shreyshi,Gujarat,Surat,Clothing,T-shirt,171,17,6
+B-25970,2019-01-22,2019,1,January,Rhea,Maharashtra,Mumbai,Electronics,Printers,203,84,2
+B-25970,2019-01-22,2019,1,January,Rhea,Maharashtra,Mumbai,Furniture,Bookcases,742,198,2
+B-25970,2019-01-22,2019,1,January,Rhea,Maharashtra,Mumbai,Clothing,Stole,111,9,4
+B-25970,2019-01-22,2019,1,January,Rhea,Maharashtra,Mumbai,Electronics,Phones,365,107,3
+B-25971,2019-01-22,2019,1,January,Mitali,"Madhya Pradesh",Indore,Furniture,Bookcases,244,83,2
+B-25972,2019-01-23,2019,1,January,Jesslyn,Rajasthan,Udaipur,Electronics,Accessories,115,47,2
+B-25973,2019-01-24,2019,1,January,Seema,"Uttar Pradesh",Allahabad,Clothing,Stole,571,108,12
+B-25973,2019-01-24,2019,1,January,Seema,"Uttar Pradesh",Allahabad,Clothing,Hankerchief,398,111,8
+B-25973,2019-01-24,2019,1,January,Seema,"Uttar Pradesh",Allahabad,Clothing,Shirt,79,39,2
+B-25973,2019-01-24,2019,1,January,Seema,"Uttar Pradesh",Allahabad,Clothing,Leggings,39,14,5
+B-25973,2019-01-24,2019,1,January,Seema,"Uttar Pradesh",Allahabad,Electronics,Printers,4141,1698,13
+B-25974,2019-01-25,2019,1,January,Manisha,Rajasthan,Udaipur,Furniture,Bookcases,662,240,2
+B-25975,2019-01-25,2019,1,January,Priyanka,"Uttar Pradesh",Allahabad,Clothing,Skirt,29,2,3
+B-25976,2019-01-25,2019,1,January,Piyam,Punjab,Amritsar,Clothing,T-shirt,193,8,4
+B-25977,2019-01-27,2019,1,January,Aayushi,Gujarat,Surat,Clothing,Stole,27,1,1
+B-25977,2019-01-27,2019,1,January,Aayushi,Gujarat,Surat,Clothing,Stole,74,29,3
+B-25977,2019-01-27,2019,1,January,Aayushi,Gujarat,Surat,Clothing,T-shirt,180,54,4
+B-25978,2019-01-27,2019,1,January,Parin,Maharashtra,Mumbai,Electronics,"Electronic Games",1063,-175,4
+B-25978,2019-01-27,2019,1,January,Parin,Maharashtra,Mumbai,Clothing,Stole,341,160,7
+B-25979,2019-01-27,2019,1,January,Shivangi,"Madhya Pradesh",Indore,Clothing,Saree,560,44,3
+B-25979,2019-01-27,2019,1,January,Shivangi,"Madhya Pradesh",Indore,Clothing,Shirt,57,27,2
+B-25979,2019-01-27,2019,1,January,Shivangi,"Madhya Pradesh",Indore,Furniture,Bookcases,284,45,2
+B-25979,2019-01-27,2019,1,January,Shivangi,"Madhya Pradesh",Indore,Clothing,Hankerchief,12,1,2
+B-25979,2019-01-27,2019,1,January,Shivangi,"Madhya Pradesh",Indore,Clothing,Kurti,82,27,3
+B-25980,2019-01-27,2019,1,January,Shweta,Rajasthan,Udaipur,Clothing,Kurti,22,11,3
+B-25981,2019-01-28,2019,1,January,Amruta,Delhi,Delhi,Clothing,Leggings,42,13,3
+B-25981,2019-01-28,2019,1,January,Amruta,Delhi,Delhi,Clothing,Saree,54,12,3
+B-25981,2019-01-28,2019,1,January,Amruta,Delhi,Delhi,Clothing,T-shirt,62,8,2
+B-25981,2019-01-28,2019,1,January,Amruta,Delhi,Delhi,Furniture,Bookcases,245,91,2
+B-25981,2019-01-28,2019,1,January,Amruta,Delhi,Delhi,Electronics,Phones,867,251,5
+B-25981,2019-01-28,2019,1,January,Amruta,Delhi,Delhi,Clothing,Stole,48,2,3
+B-25982,2019-01-29,2019,1,January,Hemangi,Delhi,Delhi,Clothing,Leggings,13,3,1
+B-25983,2019-01-30,2019,1,January,Atul,Delhi,Delhi,Clothing,Saree,230,5,2
+B-25983,2019-01-30,2019,1,January,Atul,Delhi,Delhi,Furniture,Chairs,32,-12,1
+B-25983,2019-01-30,2019,1,January,Atul,Delhi,Delhi,Furniture,Furnishings,161,-229,8
+B-25983,2019-01-30,2019,1,January,Atul,Delhi,Delhi,Clothing,T-shirt,50,-4,6
+B-25983,2019-01-30,2019,1,January,Atul,Delhi,Delhi,Furniture,Bookcases,561,118,5
+B-25984,2019-01-30,2019,1,January,Kajal,Delhi,Delhi,Clothing,Stole,304,97,6
+B-25985,2019-01-31,2019,1,January,Ginny,"Madhya Pradesh",Indore,Clothing,Kurti,197,20,4
+B-25985,2019-01-31,2019,1,January,Ginny,"Madhya Pradesh",Indore,Clothing,Shirt,108,26,4
+B-25985,2019-01-31,2019,1,January,Ginny,"Madhya Pradesh",Indore,Clothing,Hankerchief,32,8,5
+B-25985,2019-01-31,2019,1,January,Ginny,"Madhya Pradesh",Indore,Clothing,Stole,44,11,4
+B-25986,2019-01-31,2019,1,January,Shweta,Rajasthan,Udaipur,Furniture,Furnishings,749,307,7
+B-25986,2019-01-31,2019,1,January,Shweta,Rajasthan,Udaipur,Clothing,Leggings,71,4,5
+B-25986,2019-01-31,2019,1,January,Shweta,Rajasthan,Udaipur,Electronics,Printers,487,-23,3
+B-25986,2019-01-31,2019,1,January,Shweta,Rajasthan,Udaipur,Electronics,"Electronic Games",918,22,9
+B-25987,2019-01-31,2019,1,January,Manjiri,Delhi,Delhi,Clothing,Stole,299,0,6
+B-25987,2019-01-31,2019,1,January,Manjiri,Delhi,Delhi,Clothing,Hankerchief,88,11,7
+B-25988,2019-01-31,2019,1,January,Nirja,Delhi,Delhi,Clothing,Skirt,79,24,9
+B-25989,2019-02-01,2019,2,February,Anjali,Delhi,Delhi,Clothing,Hankerchief,44,14,3
+B-25989,2019-02-01,2019,2,February,Anjali,Delhi,Delhi,Clothing,Stole,10,5,1
+B-25989,2019-02-01,2019,2,February,Anjali,Delhi,Delhi,Electronics,Accessories,42,15,1
+B-25989,2019-02-01,2019,2,February,Anjali,Delhi,Delhi,Furniture,Bookcases,330,81,1
+B-25989,2019-02-01,2019,2,February,Anjali,Delhi,Delhi,Clothing,Hankerchief,338,41,7
+B-25990,2019-02-02,2019,2,February,Mugdha,Delhi,Delhi,Clothing,Saree,71,32,3
+B-25991,2019-02-03,2019,2,February,Mansi,"Madhya Pradesh",Indore,Clothing,Shirt,188,13,7
+B-25991,2019-02-03,2019,2,February,Mansi,"Madhya Pradesh",Indore,Furniture,Chairs,90,30,2
+B-25991,2019-02-03,2019,2,February,Mansi,"Madhya Pradesh",Indore,Clothing,Hankerchief,13,5,2
+B-25992,2019-02-03,2019,2,February,Gaurav,Rajasthan,Udaipur,Clothing,Shirt,141,41,3
+B-25993,2019-02-03,2019,2,February,Harshal,Delhi,Delhi,Clothing,Stole,44,8,2
+B-25993,2019-02-03,2019,2,February,Harshal,Delhi,Delhi,Electronics,Printers,610,208,3
+B-25993,2019-02-03,2019,2,February,Harshal,Delhi,Delhi,Furniture,Tables,4363,305,5
+B-25993,2019-02-03,2019,2,February,Harshal,Delhi,Delhi,Electronics,Phones,414,199,3
+B-25993,2019-02-03,2019,2,February,Harshal,Delhi,Delhi,Furniture,Furnishings,221,26,7
+B-25993,2019-02-03,2019,2,February,Harshal,Delhi,Delhi,Furniture,Furnishings,201,32,4
+B-25993,2019-02-03,2019,2,February,Harshal,Delhi,Delhi,Electronics,Printers,173,86,1
+B-25994,2019-02-03,2019,2,February,Omkar,Delhi,Delhi,Electronics,Phones,196,-7,5
+B-25995,2019-02-04,2019,2,February,Yohann,Delhi,Delhi,Furniture,Bookcases,1314,342,3
+B-25996,2019-02-04,2019,2,February,Prashant,Delhi,Delhi,Clothing,Skirt,62,6,6
+B-25996,2019-02-04,2019,2,February,Prashant,Delhi,Delhi,Clothing,Hankerchief,31,2,2
+B-25996,2019-02-04,2019,2,February,Prashant,Delhi,Delhi,Furniture,Furnishings,217,72,2
+B-25996,2019-02-04,2019,2,February,Prashant,Delhi,Delhi,Clothing,Shirt,286,140,6
+B-25996,2019-02-04,2019,2,February,Prashant,Delhi,Delhi,Electronics,Phones,333,50,2
+B-25996,2019-02-04,2019,2,February,Prashant,Delhi,Delhi,Clothing,Stole,47,1,2
+B-25996,2019-02-04,2019,2,February,Prashant,Delhi,Delhi,Clothing,Saree,18,4,1
+B-25997,2019-02-04,2019,2,February,Yogesh,"Madhya Pradesh",Indore,Clothing,Hankerchief,16,6,3
+B-25997,2019-02-04,2019,2,February,Yogesh,"Madhya Pradesh",Indore,Electronics,"Electronic Games",231,99,2
+B-25997,2019-02-04,2019,2,February,Yogesh,"Madhya Pradesh",Indore,Furniture,Bookcases,2292,127,7
+B-25997,2019-02-04,2019,2,February,Yogesh,"Madhya Pradesh",Indore,Clothing,Hankerchief,48,15,1
+B-25998,2019-02-04,2019,2,February,Anmol,Rajasthan,Udaipur,Furniture,Furnishings,50,-28,5
+B-25999,2019-02-05,2019,2,February,Diwakar,Delhi,Delhi,Clothing,Stole,26,-17,1
+B-25999,2019-02-05,2019,2,February,Diwakar,Delhi,Delhi,Clothing,Stole,93,-65,4
+B-25999,2019-02-05,2019,2,February,Diwakar,Delhi,Delhi,Clothing,Saree,152,-3,5
+B-25999,2019-02-05,2019,2,February,Diwakar,Delhi,Delhi,Electronics,"Electronic Games",51,-49,2
+B-25999,2019-02-05,2019,2,February,Diwakar,Delhi,Delhi,Clothing,Stole,352,74,8
+B-25999,2019-02-05,2019,2,February,Diwakar,Delhi,Delhi,Electronics,Phones,129,11,2
+B-25999,2019-02-05,2019,2,February,Diwakar,Delhi,Delhi,Clothing,Shirt,223,62,7
+B-25999,2019-02-05,2019,2,February,Diwakar,Delhi,Delhi,Electronics,Accessories,770,323,3
+B-25999,2019-02-05,2019,2,February,Diwakar,Delhi,Delhi,Clothing,Hankerchief,222,74,5
+B-25999,2019-02-05,2019,2,February,Diwakar,Delhi,Delhi,Clothing,Saree,215,-30,2
+B-25999,2019-02-05,2019,2,February,Diwakar,Delhi,Delhi,Furniture,Furnishings,109,40,1
+B-26000,2019-02-06,2019,2,February,Shubham,Delhi,Delhi,Clothing,Skirt,43,9,4
+B-26000,2019-02-06,2019,2,February,Shubham,Delhi,Delhi,Electronics,Printers,676,151,3
+B-26000,2019-02-06,2019,2,February,Shubham,Delhi,Delhi,Furniture,Chairs,597,93,4
+B-26001,2019-02-07,2019,2,February,Patil,Delhi,Delhi,Clothing,Hankerchief,13,0,2
+B-26001,2019-02-07,2019,2,February,Patil,Delhi,Delhi,Furniture,Furnishings,149,17,4
+B-26001,2019-02-07,2019,2,February,Patil,Delhi,Delhi,Clothing,Skirt,8,2,2
+B-26001,2019-02-07,2019,2,February,Patil,Delhi,Delhi,Clothing,Skirt,50,9,6
+B-26002,2019-02-08,2019,2,February,Harsh,Delhi,Delhi,Clothing,Stole,80,22,3
+B-26002,2019-02-08,2019,2,February,Harsh,Delhi,Delhi,Clothing,Saree,276,52,5
+B-26002,2019-02-08,2019,2,February,Harsh,Delhi,Delhi,Clothing,T-shirt,71,19,3
+B-26002,2019-02-08,2019,2,February,Harsh,Delhi,Delhi,Clothing,Saree,141,7,7
+B-26002,2019-02-08,2019,2,February,Harsh,Delhi,Delhi,Clothing,Saree,113,28,2
+B-26003,2019-02-08,2019,2,February,Hitesh,"Madhya Pradesh",Bhopal,Furniture,Chairs,315,-8,3
+B-26003,2019-02-08,2019,2,February,Hitesh,"Madhya Pradesh",Bhopal,Clothing,Hankerchief,128,47,4
+B-26003,2019-02-08,2019,2,February,Hitesh,"Madhya Pradesh",Bhopal,Furniture,Furnishings,652,13,6
+B-26003,2019-02-08,2019,2,February,Hitesh,"Madhya Pradesh",Bhopal,Furniture,Furnishings,114,41,6
+B-26003,2019-02-08,2019,2,February,Hitesh,"Madhya Pradesh",Bhopal,Clothing,T-shirt,79,16,3
+B-26003,2019-02-08,2019,2,February,Hitesh,"Madhya Pradesh",Bhopal,Clothing,Saree,498,-116,4
+B-26003,2019-02-08,2019,2,February,Hitesh,"Madhya Pradesh",Bhopal,Furniture,Tables,1745,122,2
+B-26003,2019-02-08,2019,2,February,Hitesh,"Madhya Pradesh",Bhopal,Clothing,Skirt,17,2,2
+B-26004,2019-02-08,2019,2,February,Nandita,Rajasthan,Jaipur,Clothing,Saree,147,44,3
+B-26004,2019-02-08,2019,2,February,Nandita,Rajasthan,Jaipur,Electronics,"Electronic Games",162,73,2
+B-26005,2019-02-08,2019,2,February,Parnavi,"West Bengal",Kolkata,Clothing,Stole,87,10,3
+B-26006,2019-02-09,2019,2,February,Arpita,Karnataka,Bangalore,Electronics,Accessories,1301,573,5
+B-26007,2019-02-09,2019,2,February,Shubham,"Jammu and Kashmir",Kashmir,Furniture,Bookcases,311,72,2
+B-26008,2019-02-09,2019,2,February,Kalyani,"Tamil Nadu",Chennai,Clothing,Stole,22,4,1
+B-26008,2019-02-09,2019,2,February,Kalyani,"Tamil Nadu",Chennai,Clothing,Hankerchief,206,51,4
+B-26008,2019-02-09,2019,2,February,Kalyani,"Tamil Nadu",Chennai,Clothing,Leggings,57,24,5
+B-26008,2019-02-09,2019,2,February,Kalyani,"Tamil Nadu",Chennai,Clothing,Saree,10,-1,1
+B-26009,2019-02-10,2019,2,February,Komal,"Uttar Pradesh",Lucknow,Electronics,Printers,285,128,2
+B-26009,2019-02-10,2019,2,February,Komal,"Uttar Pradesh",Lucknow,Clothing,Shirt,195,12,9
+B-26010,2019-02-11,2019,2,February,Kartikay,Bihar,Patna,Electronics,"Electronic Games",527,26,3
+B-26010,2019-02-11,2019,2,February,Kartikay,Bihar,Patna,Clothing,Stole,29,3,2
+B-26010,2019-02-11,2019,2,February,Kartikay,Bihar,Patna,Clothing,Shirt,85,13,2
+B-26010,2019-02-11,2019,2,February,Kartikay,Bihar,Patna,Clothing,Hankerchief,18,2,3
+B-26010,2019-02-11,2019,2,February,Kartikay,Bihar,Patna,Furniture,Furnishings,176,-13,5
+B-26010,2019-02-11,2019,2,February,Kartikay,Bihar,Patna,Clothing,T-shirt,55,3,3
+B-26011,2019-02-12,2019,2,February,Bharat,Gujarat,Ahmedabad,Clothing,Stole,93,44,2
+B-26012,2019-02-13,2019,2,February,Pearl,Maharashtra,Pune,Clothing,Saree,21,8,2
+B-26013,2019-02-13,2019,2,February,Jahan,"Madhya Pradesh",Bhopal,Clothing,Skirt,29,10,3
+B-26014,2019-02-13,2019,2,February,Divsha,Rajasthan,Jaipur,Furniture,Chairs,406,97,7
+B-26014,2019-02-13,2019,2,February,Divsha,Rajasthan,Jaipur,Furniture,Chairs,278,39,5
+B-26015,2019-02-14,2019,2,February,Kasheen,"West Bengal",Kolkata,Clothing,Saree,128,55,1
+B-26016,2019-02-14,2019,2,February,Hazel,Karnataka,Bangalore,Clothing,Shirt,74,9,3
+B-26016,2019-02-14,2019,2,February,Hazel,Karnataka,Bangalore,Clothing,Hankerchief,202,4,4
+B-26016,2019-02-14,2019,2,February,Hazel,Karnataka,Bangalore,Electronics,"Electronic Games",429,61,3
+B-26016,2019-02-14,2019,2,February,Hazel,Karnataka,Bangalore,Electronics,"Electronic Games",134,-13,3
+B-26017,2019-02-14,2019,2,February,Sonakshi,"Jammu and Kashmir",Kashmir,Furniture,Chairs,78,7,1
+B-26018,2019-02-14,2019,2,February,Aarushi,"Tamil Nadu",Chennai,Furniture,Furnishings,326,107,3
+B-26018,2019-02-14,2019,2,February,Aarushi,"Tamil Nadu",Chennai,Clothing,Hankerchief,61,8,4
+B-26019,2019-02-15,2019,2,February,Jitesh,"Uttar Pradesh",Lucknow,Clothing,T-shirt,585,175,13
+B-26020,2019-02-16,2019,2,February,Yogesh,Bihar,Patna,Electronics,Accessories,319,102,6
+B-26021,2019-02-17,2019,2,February,Anita,Kerala,Thiruvananthapuram,Furniture,Furnishings,122,59,7
+B-26021,2019-02-17,2019,2,February,Anita,Kerala,Thiruvananthapuram,Clothing,Stole,49,21,1
+B-26021,2019-02-17,2019,2,February,Anita,Kerala,Thiruvananthapuram,Clothing,Hankerchief,21,-12,3
+B-26022,2019-02-18,2019,2,February,Shrichand,Punjab,Chandigarh,Electronics,Phones,1824,-1303,8
+B-26023,2019-02-19,2019,2,February,Mukesh,Haryana,Chandigarh,Furniture,Bookcases,1117,447,10
+B-26023,2019-02-19,2019,2,February,Mukesh,Haryana,Chandigarh,Furniture,Furnishings,29,0,3
+B-26023,2019-02-19,2019,2,February,Mukesh,Haryana,Chandigarh,Clothing,Stole,66,22,3
+B-26023,2019-02-19,2019,2,February,Mukesh,Haryana,Chandigarh,Clothing,Stole,59,21,2
+B-26024,2019-02-19,2019,2,February,Vandana,"Himachal Pradesh",Simla,Clothing,Stole,168,18,6
+B-26025,2019-02-19,2019,2,February,Bhavna,Sikkim,Gangtok,Clothing,Stole,155,5,3
+B-26025,2019-02-19,2019,2,February,Bhavna,Sikkim,Gangtok,Clothing,Stole,32,1,2
+B-26025,2019-02-19,2019,2,February,Bhavna,Sikkim,Gangtok,Clothing,Hankerchief,41,19,5
+B-26026,2019-02-19,2019,2,February,Kanak,Goa,Goa,Clothing,Hankerchief,255,76,9
+B-26026,2019-02-19,2019,2,February,Kanak,Goa,Goa,Clothing,Kurti,25,2,3
+B-26027,2019-02-20,2019,2,February,Sagar,Nagaland,Kohima,Clothing,T-shirt,54,8,4
+B-26028,2019-02-20,2019,2,February,Manju,"Andhra Pradesh",Hyderabad,Clothing,Shirt,77,36,2
+B-26028,2019-02-20,2019,2,February,Manju,"Andhra Pradesh",Hyderabad,Electronics,Accessories,115,0,1
+B-26028,2019-02-20,2019,2,February,Manju,"Andhra Pradesh",Hyderabad,Electronics,Phones,1272,547,2
+B-26029,2019-02-20,2019,2,February,Ramesh,Gujarat,Ahmedabad,Clothing,T-shirt,21,10,1
+B-26030,2019-02-21,2019,2,February,Sarita,Maharashtra,Pune,Clothing,Hankerchief,92,5,6
+B-26030,2019-02-21,2019,2,February,Sarita,Maharashtra,Pune,Clothing,Skirt,11,5,1
+B-26030,2019-02-21,2019,2,February,Sarita,Maharashtra,Pune,Electronics,Accessories,221,35,4
+B-26030,2019-02-21,2019,2,February,Sarita,Maharashtra,Pune,Clothing,Stole,50,25,5
+B-26030,2019-02-21,2019,2,February,Sarita,Maharashtra,Pune,Clothing,Shirt,89,36,3
+B-26030,2019-02-21,2019,2,February,Sarita,Maharashtra,Pune,Electronics,Printers,291,93,2
+B-26031,2019-02-22,2019,2,February,Deepak,"Madhya Pradesh",Bhopal,Clothing,Leggings,67,9,4
+B-26032,2019-02-22,2019,2,February,Monisha,Rajasthan,Jaipur,Clothing,Saree,47,15,5
+B-26033,2019-02-22,2019,2,February,Atharv,"West Bengal",Kolkata,Electronics,Accessories,774,170,3
+B-26033,2019-02-22,2019,2,February,Atharv,"West Bengal",Kolkata,Furniture,Bookcases,143,32,1
+B-26033,2019-02-22,2019,2,February,Atharv,"West Bengal",Kolkata,Clothing,Shirt,111,35,5
+B-26034,2019-02-23,2019,2,February,Vini,Karnataka,Bangalore,Electronics,Accessories,425,183,5
+B-26035,2019-02-23,2019,2,February,Pinky,"Jammu and Kashmir",Kashmir,Clothing,Saree,291,119,11
+B-26035,2019-02-23,2019,2,February,Pinky,"Jammu and Kashmir",Kashmir,Electronics,Phones,520,151,3
+B-26035,2019-02-23,2019,2,February,Pinky,"Jammu and Kashmir",Kashmir,Electronics,"Electronic Games",369,15,3
+B-26036,2019-02-23,2019,2,February,Bhishm,Maharashtra,Mumbai,Furniture,Furnishings,341,44,7
+B-26037,2019-02-23,2019,2,February,Hitika,"Madhya Pradesh",Indore,Clothing,Stole,171,68,7
+B-26038,2019-02-24,2019,2,February,Pooja,Bihar,Patna,Clothing,T-shirt,41,19,2
+B-26038,2019-02-24,2019,2,February,Pooja,Bihar,Patna,Clothing,Shirt,130,61,3
+B-26038,2019-02-24,2019,2,February,Pooja,Bihar,Patna,Clothing,Stole,52,14,2
+B-26038,2019-02-24,2019,2,February,Pooja,Bihar,Patna,Clothing,T-shirt,30,6,1
+B-26039,2019-02-25,2019,2,February,Hemant,Kerala,Thiruvananthapuram,Clothing,Shirt,83,34,5
+B-26040,2019-02-26,2019,2,February,Sahil,Punjab,Chandigarh,Clothing,Stole,38,9,2
+B-26040,2019-02-26,2019,2,February,Sahil,Punjab,Chandigarh,Clothing,Hankerchief,113,24,4
+B-26040,2019-02-26,2019,2,February,Sahil,Punjab,Chandigarh,Clothing,Trousers,833,93,3
+B-26041,2019-02-27,2019,2,February,Ritu,Haryana,Chandigarh,Furniture,Furnishings,176,-28,5
+B-26042,2019-02-28,2019,2,February,Manish,"Himachal Pradesh",Simla,Clothing,Stole,36,15,3
+B-26043,2019-03-01,2019,3,March,Amit,Sikkim,Gangtok,Clothing,Stole,185,48,4
+B-26043,2019-03-01,2019,3,March,Amit,Sikkim,Gangtok,Clothing,Hankerchief,62,28,5
+B-26043,2019-03-01,2019,3,March,Amit,Sikkim,Gangtok,Clothing,Hankerchief,79,5,6
+B-26043,2019-03-01,2019,3,March,Amit,Sikkim,Gangtok,Clothing,Skirt,30,12,3
+B-26043,2019-03-01,2019,3,March,Amit,Sikkim,Gangtok,Clothing,Stole,122,50,7
+B-26044,2019-03-02,2019,3,March,Sanjay,Goa,Goa,Clothing,Skirt,28,10,3
+B-26045,2019-03-03,2019,3,March,Nidhi,Nagaland,Kohima,Furniture,Furnishings,302,75,6
+B-26045,2019-03-03,2019,3,March,Nidhi,Nagaland,Kohima,Clothing,Stole,376,0,7
+B-26045,2019-03-03,2019,3,March,Nidhi,Nagaland,Kohima,Clothing,Saree,179,77,1
+B-26045,2019-03-03,2019,3,March,Nidhi,Nagaland,Kohima,Clothing,Stole,27,5,1
+B-26046,2019-03-04,2019,3,March,Nishi,Maharashtra,Mumbai,Clothing,Hankerchief,32,3,8
+B-26047,2019-03-04,2019,3,March,Ashmi,"Madhya Pradesh",Indore,Clothing,Skirt,55,12,5
+B-26048,2019-03-04,2019,3,March,Parth,Maharashtra,Pune,Electronics,Accessories,163,81,2
+B-26048,2019-03-04,2019,3,March,Parth,Maharashtra,Pune,Furniture,Chairs,401,13,6
+B-26048,2019-03-04,2019,3,March,Parth,Maharashtra,Pune,Furniture,Tables,1461,202,5
+B-26048,2019-03-04,2019,3,March,Parth,Maharashtra,Pune,Clothing,Trousers,1104,209,4
+B-26049,2019-03-05,2019,3,March,Lisha,"Madhya Pradesh",Bhopal,Clothing,Hankerchief,100,28,2
+B-26050,2019-03-06,2019,3,March,Paridhi,Rajasthan,Jaipur,Clothing,T-shirt,325,32,7
+B-26050,2019-03-06,2019,3,March,Paridhi,Rajasthan,Jaipur,Clothing,Saree,169,55,4
+B-26050,2019-03-06,2019,3,March,Paridhi,Rajasthan,Jaipur,Electronics,Phones,487,143,4
+B-26050,2019-03-06,2019,3,March,Paridhi,Rajasthan,Jaipur,Electronics,Accessories,166,27,2
+B-26050,2019-03-06,2019,3,March,Paridhi,Rajasthan,Jaipur,Clothing,Saree,79,32,3
+B-26050,2019-03-06,2019,3,March,Paridhi,Rajasthan,Jaipur,Clothing,Shirt,32,6,3
+B-26050,2019-03-06,2019,3,March,Paridhi,Rajasthan,Jaipur,Clothing,Stole,38,9,2
+B-26050,2019-03-06,2019,3,March,Paridhi,Rajasthan,Jaipur,Clothing,Hankerchief,284,44,6
+B-26050,2019-03-06,2019,3,March,Paridhi,Rajasthan,Jaipur,Electronics,Printers,382,92,2
+B-26051,2019-03-07,2019,3,March,Parishi,"West Bengal",Kolkata,Clothing,T-shirt,184,85,6
+B-26051,2019-03-07,2019,3,March,Parishi,"West Bengal",Kolkata,Furniture,Bookcases,676,195,5
+B-26051,2019-03-07,2019,3,March,Parishi,"West Bengal",Kolkata,Furniture,Bookcases,669,74,5
+B-26051,2019-03-07,2019,3,March,Parishi,"West Bengal",Kolkata,Clothing,Stole,80,22,3
+B-26051,2019-03-07,2019,3,March,Parishi,"West Bengal",Kolkata,Clothing,Stole,216,50,4
+B-26051,2019-03-07,2019,3,March,Parishi,"West Bengal",Kolkata,Clothing,Hankerchief,85,24,10
+B-26051,2019-03-07,2019,3,March,Parishi,"West Bengal",Kolkata,Clothing,Saree,382,119,2
+B-26051,2019-03-07,2019,3,March,Parishi,"West Bengal",Kolkata,Electronics,Accessories,490,88,2
+B-26051,2019-03-07,2019,3,March,Parishi,"West Bengal",Kolkata,Electronics,Printers,1337,147,7
+B-26051,2019-03-07,2019,3,March,Parishi,"West Bengal",Kolkata,Electronics,"Electronic Games",600,102,5
+B-26052,2019-03-08,2019,3,March,Ajay,Karnataka,Bangalore,Clothing,Kurti,78,28,6
+B-26052,2019-03-08,2019,3,March,Ajay,Karnataka,Bangalore,Clothing,T-shirt,101,16,4
+B-26052,2019-03-08,2019,3,March,Ajay,Karnataka,Bangalore,Clothing,Saree,145,0,3
+B-26052,2019-03-08,2019,3,March,Ajay,Karnataka,Bangalore,Clothing,Kurti,148,23,4
+B-26052,2019-03-08,2019,3,March,Ajay,Karnataka,Bangalore,Clothing,Shirt,15,1,1
+B-26052,2019-03-08,2019,3,March,Ajay,Karnataka,Bangalore,Clothing,Stole,25,7,2
+B-26052,2019-03-08,2019,3,March,Ajay,Karnataka,Bangalore,Electronics,Accessories,774,170,3
+B-26053,2019-03-09,2019,3,March,Kirti,"Jammu and Kashmir",Kashmir,Clothing,Skirt,17,1,2
+B-26053,2019-03-09,2019,3,March,Kirti,"Jammu and Kashmir",Kashmir,Furniture,Bookcases,246,61,2
+B-26053,2019-03-09,2019,3,March,Kirti,"Jammu and Kashmir",Kashmir,Clothing,Saree,425,208,7
+B-26053,2019-03-09,2019,3,March,Kirti,"Jammu and Kashmir",Kashmir,Electronics,Accessories,93,31,3
+B-26053,2019-03-09,2019,3,March,Kirti,"Jammu and Kashmir",Kashmir,Furniture,Bookcases,594,89,3
+B-26053,2019-03-09,2019,3,March,Kirti,"Jammu and Kashmir",Kashmir,Clothing,Stole,85,2,6
+B-26053,2019-03-09,2019,3,March,Kirti,"Jammu and Kashmir",Kashmir,Clothing,Skirt,27,6,3
+B-26053,2019-03-09,2019,3,March,Kirti,"Jammu and Kashmir",Kashmir,Furniture,Chairs,120,1,1
+B-26053,2019-03-09,2019,3,March,Kirti,"Jammu and Kashmir",Kashmir,Clothing,Stole,162,55,3
+B-26054,2019-03-10,2019,3,March,Mayank,Maharashtra,Mumbai,Clothing,Hankerchief,246,98,5
+B-26054,2019-03-10,2019,3,March,Mayank,Maharashtra,Mumbai,Clothing,Saree,88,20,2
+B-26054,2019-03-10,2019,3,March,Mayank,Maharashtra,Mumbai,Clothing,Shirt,88,19,2
+B-26054,2019-03-10,2019,3,March,Mayank,Maharashtra,Mumbai,Electronics,Accessories,139,21,3
+B-26054,2019-03-10,2019,3,March,Mayank,Maharashtra,Mumbai,Clothing,Stole,139,36,3
+B-26054,2019-03-10,2019,3,March,Mayank,Maharashtra,Mumbai,Clothing,Stole,138,11,5
+B-26054,2019-03-10,2019,3,March,Mayank,Maharashtra,Mumbai,Clothing,Stole,156,23,3
+B-26054,2019-03-10,2019,3,March,Mayank,Maharashtra,Mumbai,Electronics,"Electronic Games",559,174,2
+B-26055,2019-03-10,2019,3,March,Yaanvi,"Madhya Pradesh",Indore,Clothing,Stole,227,48,5
+B-26055,2019-03-10,2019,3,March,Yaanvi,"Madhya Pradesh",Indore,Furniture,Chairs,5729,64,14
+B-26055,2019-03-10,2019,3,March,Yaanvi,"Madhya Pradesh",Indore,Clothing,T-shirt,94,27,2
+B-26055,2019-03-10,2019,3,March,Yaanvi,"Madhya Pradesh",Indore,Clothing,Shirt,213,4,14
+B-26055,2019-03-10,2019,3,March,Yaanvi,"Madhya Pradesh",Indore,Electronics,Printers,250,-12,2
+B-26055,2019-03-10,2019,3,March,Yaanvi,"Madhya Pradesh",Indore,Clothing,Saree,43,11,1
+B-26055,2019-03-10,2019,3,March,Yaanvi,"Madhya Pradesh",Indore,Furniture,Bookcases,1218,420,8
+B-26055,2019-03-10,2019,3,March,Yaanvi,"Madhya Pradesh",Indore,Electronics,Phones,671,114,9
+B-26055,2019-03-10,2019,3,March,Yaanvi,"Madhya Pradesh",Indore,Clothing,Shirt,57,7,2
+B-26056,2019-03-10,2019,3,March,Sonal,Bihar,Patna,Clothing,Stole,70,24,3
+B-26056,2019-03-10,2019,3,March,Sonal,Bihar,Patna,Clothing,Hankerchief,47,20,7
+B-26056,2019-03-10,2019,3,March,Sonal,Bihar,Patna,Clothing,Hankerchief,33,9,2
+B-26056,2019-03-10,2019,3,March,Sonal,Bihar,Patna,Clothing,Saree,424,161,2
+B-26056,2019-03-10,2019,3,March,Sonal,Bihar,Patna,Electronics,Phones,391,90,6
+B-26056,2019-03-10,2019,3,March,Sonal,Bihar,Patna,Clothing,Hankerchief,15,6,2
+B-26056,2019-03-10,2019,3,March,Sonal,Bihar,Patna,Clothing,Hankerchief,101,11,2
+B-26056,2019-03-10,2019,3,March,Sonal,Bihar,Patna,Clothing,Hankerchief,31,9,2
+B-26056,2019-03-10,2019,3,March,Sonal,Bihar,Patna,Electronics,Accessories,220,40,2
+B-26056,2019-03-10,2019,3,March,Sonal,Bihar,Patna,Furniture,Bookcases,213,-145,3
+B-26056,2019-03-10,2019,3,March,Sonal,Bihar,Patna,Clothing,Kurti,19,-18,4
+B-26056,2019-03-10,2019,3,March,Sonal,Bihar,Patna,Clothing,Hankerchief,206,18,4
+B-26057,2019-03-10,2019,3,March,Sharda,Kerala,Thiruvananthapuram,Electronics,Printers,736,346,5
+B-26057,2019-03-10,2019,3,March,Sharda,Kerala,Thiruvananthapuram,Clothing,T-shirt,54,8,4
+B-26057,2019-03-10,2019,3,March,Sharda,Kerala,Thiruvananthapuram,Furniture,Bookcases,659,-37,2
+B-26057,2019-03-10,2019,3,March,Sharda,Kerala,Thiruvananthapuram,Clothing,Trousers,224,87,3
+B-26058,2019-03-11,2019,3,March,Aditya,Punjab,Chandigarh,Clothing,Hankerchief,212,97,7
+B-26059,2019-03-12,2019,3,March,Rachna,Haryana,Chandigarh,Clothing,T-shirt,20,6,1
+B-26060,2019-03-13,2019,3,March,Chirag,Maharashtra,Mumbai,Clothing,Saree,382,68,3
+B-26061,2019-03-14,2019,3,March,Anurag,"Madhya Pradesh",Indore,Electronics,Accessories,508,203,2
+B-26061,2019-03-14,2019,3,March,Anurag,"Madhya Pradesh",Indore,Electronics,Printers,965,-68,3
+B-26061,2019-03-14,2019,3,March,Anurag,"Madhya Pradesh",Indore,Electronics,Printers,206,12,1
+B-26061,2019-03-14,2019,3,March,Anurag,"Madhya Pradesh",Indore,Clothing,Saree,642,180,5
+B-26061,2019-03-14,2019,3,March,Anurag,"Madhya Pradesh",Indore,Clothing,Stole,109,52,2
+B-26061,2019-03-14,2019,3,March,Anurag,"Madhya Pradesh",Indore,Clothing,T-shirt,27,8,2
+B-26062,2019-03-15,2019,3,March,Tushina,Goa,Goa,Clothing,Stole,44,-40,3
+B-26062,2019-03-15,2019,3,March,Tushina,Goa,Goa,Clothing,Stole,50,-17,2
+B-26062,2019-03-15,2019,3,March,Tushina,Goa,Goa,Clothing,Stole,13,-2,1
+B-26063,2019-03-15,2019,3,March,Farah,Nagaland,Kohima,Electronics,"Electronic Games",241,-77,4
+B-26064,2019-03-16,2019,3,March,Ankita,Maharashtra,Mumbai,Clothing,Leggings,75,2,5
+B-26064,2019-03-16,2019,3,March,Ankita,Maharashtra,Mumbai,Clothing,Hankerchief,61,3,4
+B-26064,2019-03-16,2019,3,March,Ankita,Maharashtra,Mumbai,Clothing,T-shirt,122,38,6
+B-26064,2019-03-16,2019,3,March,Ankita,Maharashtra,Mumbai,Clothing,Saree,22,0,2
+B-26065,2019-03-16,2019,3,March,Nida,"Madhya Pradesh",Indore,Clothing,Stole,146,19,5
+B-26066,2019-03-16,2019,3,March,Priyanka,Maharashtra,Pune,Clothing,Saree,86,22,2
+B-26067,2019-03-16,2019,3,March,Tulika,"Madhya Pradesh",Bhopal,Furniture,Bookcases,618,27,4
+B-26067,2019-03-16,2019,3,March,Tulika,"Madhya Pradesh",Bhopal,Clothing,Hankerchief,53,2,4
+B-26067,2019-03-16,2019,3,March,Tulika,"Madhya Pradesh",Bhopal,Clothing,Saree,1120,199,6
+B-26067,2019-03-16,2019,3,March,Tulika,"Madhya Pradesh",Bhopal,Electronics,Printers,1137,-14,7
+B-26067,2019-03-16,2019,3,March,Tulika,"Madhya Pradesh",Bhopal,Clothing,T-shirt,67,2,4
+B-26068,2019-03-16,2019,3,March,Shefali,Rajasthan,Jaipur,Electronics,Accessories,193,33,5
+B-26069,2019-03-17,2019,3,March,Sanskriti,"West Bengal",Kolkata,Clothing,Kurti,55,18,2
+B-26070,2019-03-18,2019,3,March,Shruti,Karnataka,Bangalore,Clothing,Shirt,54,12,4
+B-26070,2019-03-18,2019,3,March,Shruti,Karnataka,Bangalore,Furniture,Furnishings,582,262,5
+B-26070,2019-03-18,2019,3,March,Shruti,Karnataka,Bangalore,Clothing,Trousers,75,29,1
+B-26070,2019-03-18,2019,3,March,Shruti,Karnataka,Bangalore,Clothing,Hankerchief,14,7,2
+B-26071,2019-03-19,2019,3,March,Subhashree,"Jammu and Kashmir",Kashmir,Clothing,Hankerchief,21,4,3
+B-26072,2019-03-20,2019,3,March,Sweta,Maharashtra,Mumbai,Electronics,"Electronic Games",313,44,3
+B-26073,2019-03-21,2019,3,March,Pournamasi,"Madhya Pradesh",Indore,Clothing,Hankerchief,37,17,3
+B-26073,2019-03-21,2019,3,March,Pournamasi,"Madhya Pradesh",Indore,Clothing,Stole,290,110,9
+B-26073,2019-03-21,2019,3,March,Pournamasi,"Madhya Pradesh",Indore,Clothing,Hankerchief,122,11,4
+B-26073,2019-03-21,2019,3,March,Pournamasi,"Madhya Pradesh",Indore,Clothing,Saree,29,9,3
+B-26073,2019-03-21,2019,3,March,Pournamasi,"Madhya Pradesh",Indore,Electronics,Printers,1514,742,4
+B-26074,2019-03-21,2019,3,March,Bharat,Gujarat,Ahmedabad,Clothing,Leggings,57,21,4
+B-26075,2019-03-21,2019,3,March,Pearl,Maharashtra,Pune,Clothing,Stole,34,12,2
+B-26076,2019-03-21,2019,3,March,Jahan,"Madhya Pradesh",Bhopal,Clothing,Stole,91,22,2
+B-26076,2019-03-21,2019,3,March,Jahan,"Madhya Pradesh",Bhopal,Clothing,Shirt,133,46,5
+B-26076,2019-03-21,2019,3,March,Jahan,"Madhya Pradesh",Bhopal,Clothing,T-shirt,60,13,2
+B-26076,2019-03-21,2019,3,March,Jahan,"Madhya Pradesh",Bhopal,Clothing,Saree,19,4,2
+B-26076,2019-03-21,2019,3,March,Jahan,"Madhya Pradesh",Bhopal,Furniture,Bookcases,450,190,4
+B-26077,2019-03-22,2019,3,March,Divsha,Rajasthan,Jaipur,Clothing,Hankerchief,62,11,7
+B-26078,2019-03-22,2019,3,March,Kasheen,"West Bengal",Kolkata,Clothing,Skirt,17,8,2
+B-26078,2019-03-22,2019,3,March,Kasheen,"West Bengal",Kolkata,Clothing,T-shirt,44,20,2
+B-26078,2019-03-22,2019,3,March,Kasheen,"West Bengal",Kolkata,Electronics,"Electronic Games",557,111,2
+B-26078,2019-03-22,2019,3,March,Kasheen,"West Bengal",Kolkata,Clothing,Stole,137,63,3
+B-26079,2019-03-22,2019,3,March,Hazel,Karnataka,Bangalore,Clothing,Hankerchief,18,3,2
+B-26080,2019-03-22,2019,3,March,Sonakshi,"Jammu and Kashmir",Kashmir,Clothing,T-shirt,109,35,6
+B-26081,2019-03-22,2019,3,March,Aarushi,"Tamil Nadu",Chennai,Furniture,Bookcases,359,-338,5
+B-26081,2019-03-22,2019,3,March,Aarushi,"Tamil Nadu",Chennai,Clothing,Saree,93,-84,3
+B-26081,2019-03-22,2019,3,March,Aarushi,"Tamil Nadu",Chennai,Electronics,Accessories,169,0,3
+B-26081,2019-03-22,2019,3,March,Aarushi,"Tamil Nadu",Chennai,Clothing,Stole,79,33,4
+B-26081,2019-03-22,2019,3,March,Aarushi,"Tamil Nadu",Chennai,Clothing,Hankerchief,24,11,3
+B-26081,2019-03-22,2019,3,March,Aarushi,"Tamil Nadu",Chennai,Clothing,Saree,637,50,5
+B-26082,2019-03-23,2019,3,March,Jitesh,"Uttar Pradesh",Lucknow,Clothing,Stole,95,5,2
+B-26083,2019-03-24,2019,3,March,Yogesh,Bihar,Patna,Clothing,Leggings,43,8,3
+B-26083,2019-03-24,2019,3,March,Yogesh,Bihar,Patna,Clothing,T-shirt,145,16,3
+B-26083,2019-03-24,2019,3,March,Yogesh,Bihar,Patna,Clothing,Saree,34,3,3
+B-26083,2019-03-24,2019,3,March,Yogesh,Bihar,Patna,Electronics,Accessories,143,6,2
+B-26083,2019-03-24,2019,3,March,Yogesh,Bihar,Patna,Electronics,Accessories,45,17,1
+B-26084,2019-03-25,2019,3,March,Anita,Kerala,Thiruvananthapuram,Electronics,"Electronic Games",209,-63,4
+B-26085,2019-03-26,2019,3,March,Shrichand,Punjab,Chandigarh,Clothing,Saree,86,22,2
+B-26085,2019-03-26,2019,3,March,Shrichand,Punjab,Chandigarh,Clothing,Trousers,1487,624,3
+B-26085,2019-03-26,2019,3,March,Shrichand,Punjab,Chandigarh,Clothing,Stole,40,17,2
+B-26085,2019-03-26,2019,3,March,Shrichand,Punjab,Chandigarh,Clothing,Saree,132,-10,3
+B-26086,2019-03-26,2019,3,March,Mukesh,Haryana,Chandigarh,Clothing,T-shirt,43,17,2
+B-26086,2019-03-26,2019,3,March,Mukesh,Haryana,Chandigarh,Electronics,Printers,762,101,6
+B-26086,2019-03-26,2019,3,March,Mukesh,Haryana,Chandigarh,Clothing,Hankerchief,25,2,2
+B-26087,2019-03-26,2019,3,March,Vandana,"Himachal Pradesh",Simla,Clothing,Saree,119,56,7
+B-26087,2019-03-26,2019,3,March,Vandana,"Himachal Pradesh",Simla,Clothing,Hankerchief,46,13,3
+B-26087,2019-03-26,2019,3,March,Vandana,"Himachal Pradesh",Simla,Electronics,"Electronic Games",311,40,1
+B-26087,2019-03-26,2019,3,March,Vandana,"Himachal Pradesh",Simla,Clothing,Stole,40,10,2
+B-26087,2019-03-26,2019,3,March,Vandana,"Himachal Pradesh",Simla,Clothing,Stole,180,0,8
+B-26088,2019-03-26,2019,3,March,Bhavna,Sikkim,Gangtok,Clothing,Hankerchief,11,5,2
+B-26089,2019-03-26,2019,3,March,Kanak,Goa,Goa,Clothing,Kurti,59,24,6
+B-26089,2019-03-26,2019,3,March,Kanak,Goa,Goa,Clothing,Hankerchief,27,4,1
+B-26089,2019-03-26,2019,3,March,Kanak,Goa,Goa,Clothing,Kurti,139,14,3
+B-26090,2019-03-27,2019,3,March,Sagar,Nagaland,Kohima,Clothing,Stole,80,22,3
+B-26091,2019-03-27,2019,3,March,Manju,"Andhra Pradesh",Hyderabad,Clothing,Stole,158,69,3
+B-26091,2019-03-27,2019,3,March,Manju,"Andhra Pradesh",Hyderabad,Clothing,Hankerchief,29,10,4
+B-26091,2019-03-27,2019,3,March,Manju,"Andhra Pradesh",Hyderabad,Clothing,Leggings,59,10,4
+B-26092,2019-03-27,2019,3,March,Ramesh,Gujarat,Ahmedabad,Clothing,T-shirt,97,14,2
+B-26093,2019-03-27,2019,3,March,Sarita,Maharashtra,Pune,Clothing,Saree,33,-1,1
+B-26093,2019-03-27,2019,3,March,Sarita,Maharashtra,Pune,Electronics,Printers,2847,712,8
+B-26093,2019-03-27,2019,3,March,Sarita,Maharashtra,Pune,Furniture,Bookcases,852,51,5
+B-26093,2019-03-27,2019,3,March,Sarita,Maharashtra,Pune,Electronics,Accessories,492,187,2
+B-26093,2019-03-27,2019,3,March,Sarita,Maharashtra,Pune,Clothing,Leggings,81,41,5
+B-26093,2019-03-27,2019,3,March,Sarita,Maharashtra,Pune,Clothing,Hankerchief,49,5,4
+B-26093,2019-03-27,2019,3,March,Sarita,Maharashtra,Pune,Clothing,Saree,148,25,3
+B-26094,2019-03-27,2019,3,March,Deepak,"Madhya Pradesh",Bhopal,Clothing,Stole,152,50,6
+B-26095,2019-03-28,2019,3,March,Monisha,Rajasthan,Jaipur,Clothing,Kurti,6,1,1
+B-26096,2019-03-28,2019,3,March,Atharv,"West Bengal",Kolkata,Clothing,Leggings,45,9,3
+B-26096,2019-03-28,2019,3,March,Atharv,"West Bengal",Kolkata,Clothing,Saree,103,46,2
+B-26096,2019-03-28,2019,3,March,Atharv,"West Bengal",Kolkata,Clothing,Shirt,140,56,4
+B-26096,2019-03-28,2019,3,March,Atharv,"West Bengal",Kolkata,Electronics,Accessories,88,11,3
+B-26096,2019-03-28,2019,3,March,Atharv,"West Bengal",Kolkata,Electronics,Phones,451,25,3
+B-26096,2019-03-28,2019,3,March,Atharv,"West Bengal",Kolkata,Clothing,Trousers,264,-26,3
+B-26097,2019-03-28,2019,3,March,Vini,Karnataka,Bangalore,Clothing,Hankerchief,97,12,2
+B-26097,2019-03-28,2019,3,March,Vini,Karnataka,Bangalore,Clothing,Hankerchief,14,5,1
+B-26097,2019-03-28,2019,3,March,Vini,Karnataka,Bangalore,Clothing,Hankerchief,19,8,2
+B-26097,2019-03-28,2019,3,March,Vini,Karnataka,Bangalore,Clothing,Leggings,39,18,2
+B-26097,2019-03-28,2019,3,March,Vini,Karnataka,Bangalore,Furniture,Chairs,185,-26,6
+B-26097,2019-03-28,2019,3,March,Vini,Karnataka,Bangalore,Electronics,Printers,663,-212,5
+B-26097,2019-03-28,2019,3,March,Vini,Karnataka,Bangalore,Electronics,"Electronic Games",671,-309,5
+B-26098,2019-03-29,2019,3,March,Pinky,"Jammu and Kashmir",Kashmir,Electronics,Accessories,82,8,3
+B-26098,2019-03-29,2019,3,March,Pinky,"Jammu and Kashmir",Kashmir,Furniture,Chairs,497,179,3
+B-26098,2019-03-29,2019,3,March,Pinky,"Jammu and Kashmir",Kashmir,Clothing,Leggings,96,48,5
+B-26098,2019-03-29,2019,3,March,Pinky,"Jammu and Kashmir",Kashmir,Clothing,Saree,409,86,3
+B-26098,2019-03-29,2019,3,March,Pinky,"Jammu and Kashmir",Kashmir,Clothing,T-shirt,59,15,2
+B-26098,2019-03-29,2019,3,March,Pinky,"Jammu and Kashmir",Kashmir,Clothing,Skirt,46,14,5
+B-26099,2019-03-30,2019,3,March,Bhishm,Maharashtra,Mumbai,Clothing,Skirt,9,3,1
+B-26099,2019-03-30,2019,3,March,Bhishm,Maharashtra,Mumbai,Clothing,Hankerchief,207,37,4
+B-26099,2019-03-30,2019,3,March,Bhishm,Maharashtra,Mumbai,Electronics,Phones,835,267,5
+B-26099,2019-03-30,2019,3,March,Bhishm,Maharashtra,Mumbai,Clothing,Trousers,2366,552,5
+B-26100,2019-03-31,2019,3,March,Hitika,"Madhya Pradesh",Indore,Furniture,Chairs,828,230,2
+B-26100,2019-03-31,2019,3,March,Hitika,"Madhya Pradesh",Indore,Clothing,T-shirt,34,10,2
+B-26100,2019-03-31,2019,3,March,Hitika,"Madhya Pradesh",Indore,Clothing,Shirt,72,16,2
